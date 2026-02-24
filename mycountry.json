@@ -1,0 +1,4039 @@
+{
+    "PROVINCE DE BUHUMUZA": {
+        "BUTAGANZWA": {
+            "BISINDE": [
+                "BISINDE",
+                "BUGARAMA",
+                "KARAMBI",
+                "KAZIMYA",
+                "NYABIGUGO",
+                "RUTIMBURA",
+                "RUTONGANYIKWA"
+            ],
+            "BIYORWA": [
+                "BIYORWA",
+                "BURENZA",
+                "MASAZI",
+                "MIHAMA",
+                "MPAME",
+                "NYAMUGARI",
+                "NYARUBABI",
+                "RUGATA",
+                "TABA"
+            ],
+            "MUGEGE": [
+                "BIGERA",
+                "CARAGATA",
+                "GAKONKO",
+                "KIVUMU",
+                "MPUNGWE",
+                "MUGEGE",
+                "MUHENE",
+                "MUSENGA",
+                "NYANGURUBE",
+                "NYANKENDE",
+                "RUBAMBAGIRE"
+            ],
+            "MURIZA": [
+                "BARTYE",
+                "GASASA",
+                "GIKWIYE",
+                "GISHUBI",
+                "KANYINYA",
+                "KIRAMBI",
+                "KIYABU",
+                "MURIZA",
+                "NYABURONDWE",
+                "NYAMIYAGA",
+                "NYARURAMBI"
+            ],
+            "RUGONGO": [
+                "KIRANGARA",
+                "KIVOGA",
+                "KIZIGAMA",
+                "MARAMVYA",
+                "NYAGASHUBI",
+                "NYANGE",
+                "RUGONGO"
+            ]
+        },
+        "BUTIHINDA": {
+            "BURAMBIRA": [
+                "BURAMBIRA",
+                "BURENZA",
+                "GIKINGO",
+                "GISABAZUBA",
+                "MIGWA",
+                "NYARUSHANGA"
+            ],
+            "BUTARUGERA": [
+                "BUHORANA",
+                "KAVUMU",
+                "KINYUKU",
+                "KOBERO",
+                "NTARUKA",
+                "RABIRO",
+                "TANGARA",
+                "WINGOMA"
+            ],
+            "BUTIHINDA": [
+                "BUCAMIHIGO",
+                "BUTIHINDA",
+                "MARAMVYA",
+                "MUNYINYA",
+                "NGARA",
+                "RUKIRA",
+                "RUSHOMBO"
+            ],
+            "BUVUMBI": [
+                "BUVUMBI",
+                "GAHAHE",
+                "GITEGA",
+                "MASAKA",
+                "NYAMIHONDI",
+                "ZAGA"
+            ],
+            "GASHOHO": [
+                "BWISHA",
+                "CIHONDA",
+                "GASHOHO",
+                "GISHAMBUSHA",
+                "GITWA",
+                "KAGARI",
+                "KINYAMI",
+                "MURUTA",
+                "MUYANGE",
+                "NKOHWA"
+            ],
+            "GISANZE": [
+                "BONERO",
+                "BUSASA",
+                "GISEBEYI",
+                "MUZINGI",
+                "RUGERERO"
+            ],
+            "GITERANYI": [
+                "BISIGA",
+                "GASENYI",
+                "GITERANYI",
+                "KARUGUNDA",
+                "NONWE",
+                "RUGESE",
+                "RUKUNGERE",
+                "RUMANDARI",
+                "SHOZA"
+            ],
+            "KAMARAMAGAMBO": [
+                "CAGIZO",
+                "GATWENZI",
+                "KAMARAMAGAMBO",
+                "KIBANDE",
+                "KINONORA",
+                "MARURI",
+                "MUGONGO",
+                "MUREHE",
+                "RWAMFU"
+            ],
+            "MASAKA": [
+                "CAGAKORI",
+                "KAYOVE",
+                "KIJUMBURA",
+                "MASAKA",
+                "NGOMO",
+                "NZOVE",
+                "RUKUSHA"
+            ],
+            "MUGANO": [
+                "KABOGO",
+                "MANGOMA",
+                "MIKA",
+                "MUGANO",
+                "MUKONI",
+                "NDAVA",
+                "RUBENGA"
+            ],
+            "NYAGATOVU": [
+                "BUNYARUKIGA",
+                "BUTEZI",
+                "BUVUMBI",
+                "GIKINGO",
+                "GITARAMUKA",
+                "KIBANDE",
+                "KOBERO",
+                "MASHITSI",
+                "MURAMA",
+                "MUSAMA",
+                "NYAGATOVU",
+                "NYAGATOVU",
+                "RUKONGWA"
+            ],
+            "RUZO": [
+                "BUGOMA",
+                "KABIRA",
+                "KAGUGO",
+                "KIDASHA",
+                "RUSENYI",
+                "RUZO",
+                "VUMASI"
+            ],
+            "TURA": [
+                "BUHANGARA",
+                "GAKONI",
+                "KINANIRA",
+                "KINYAMI",
+                "MIBAKWE",
+                "MIHIGO",
+                "MURAMA",
+                "TURA"
+            ]
+        },
+        "CANKUZO": {
+            "CANKUZO": [
+                "MUGENDA",
+                "MUGONGO",
+                "CANKUZO",
+                "GATUNGURWE",
+                "KABEZA",
+                "KABUGA",
+                "KAVUMU",
+                "MUGOZI",
+                "MUHWEZA",
+                "MUSENYI",
+                "MUTERERO",
+                "MUYAGA",
+                "NYABISINDU",
+                "NYAKIVUMU",
+                "NYAMUSENGA"
+            ],
+            "GITANGA": [
+                "KIBUNGO",
+                "BIGINA",
+                "CIKINGA",
+                "GATWARO",
+                "GITANGA",
+                "GITANGA",
+                "KAZEBA",
+                "KIGAGA",
+                "KIREMBA",
+                "MASHIGA",
+                "MUSENO",
+                "NTUKU",
+                "NYABIKENKE",
+                "NYAMATONGO",
+                "RUJUNGU",
+                "SASWE",
+                "SHINGE"
+            ],
+            "KIGAMBA": [
+                "GATUNGURU",
+                "GISENGA",
+                "HUMURE",
+                "KAZIBAZIBA",
+                "KIGAMBA",
+                "KIVUMU",
+                "NYARURAMBI",
+                "RUSAGARA",
+                "RWAMVURA"
+            ],
+            "MINYARE": [
+                "KARAGO",
+                "MUREHE",
+                "NYAKERERA",
+                "NYARUTITI",
+                "RUTOKE"
+            ]
+        },
+        "GISAGARA": {
+            "BUMBA": [
+                "BUDEGA",
+                "BUMBA",
+                "BUMBA",
+                "BUNYERERE",
+                "BUTARA",
+                "MUKA",
+                "MUNYINYA",
+                "NDERAMA",
+                "NKORO",
+                "NYAMWIYANIKE",
+                "RTYAZO",
+                "RUHEMBE",
+                "RUNEGE",
+                "RUSIGABANGAZI"
+            ],
+            "CAMAZI": [
+                "CAMAZI",
+                "GISOKO",
+                "MBURI",
+                "MUZIRE",
+                "RABIRO",
+                "RURAMBA"
+            ],
+            "CENDAJURU": [
+                "CENDAJURU",
+                "GAHOKO",
+                "KABAGENI",
+                "KIBANDE",
+                "KIGARIKA",
+                "KIRUHURA",
+                "KIYANGE"
+            ],
+            "GISAGARA": [
+                "GERERO",
+                "GISAGARA",
+                "GITANGA",
+                "GITWENGE",
+                "KAGOMA",
+                "KIBOGOYE",
+                "KIGATI",
+                "KIRAMBI",
+                "MUGANZA",
+                "MUHINGAMO",
+                "MURAGO",
+                "NYURO",
+                "RAMBA",
+                "RUBABARA"
+            ],
+            "MISHIHA": [
+                "BUYONGWE",
+                "GIKONKO",
+                "MISHIHA",
+                "MUNZENZE",
+                "RUTSINDU"
+            ],
+            "MUGERA": [
+                "BUSUMANYI",
+                "KANIHA",
+                "MUGERA",
+                "MUSEMO"
+            ],
+            "MWIRUZI": [
+                "KIBIMBA",
+                "MWIRUZI",
+                "RUGERERO",
+                "RUKWEGA",
+                "RUNIHIRA"
+            ],
+            "NYAMUGARI": [
+                "BUSYANA",
+                "GASHIGWE",
+                "GITARAMUKA",
+                "NYAMUGARI",
+                "RUKOVOVO"
+            ],
+            "TWINKWAVU": [
+                "GISORO",
+                "MISUGI",
+                "NYAGISOVU",
+                "NYAKUGUMA",
+                "TWINKWAVU"
+            ]
+        },
+        "GISURU": {
+            "GISURU": [
+                "RUSANGE",
+                "BUGAMA",
+                "BUNYAMBO",
+                "GAHINGA",
+                "GISURU",
+                "KABINGO",
+                "KINAMA",
+                "KIREKA",
+                "LTAHE",
+                "MUHINDO",
+                "MUREHE",
+                "NTENDE",
+                "NYABIGABIRO",
+                "RUYAGA",
+                "RWERAMBERE"
+            ],
+            "KABANGA": [
+                "KABANGA",
+                "KIGANGABUKO",
+                "MUNAZI",
+                "MUSUMBA",
+                "NYAMIGINA",
+                "NYAMUSASA",
+                "RUVERI"
+            ],
+            "KINYINYA": [
+                "BUGONGO",
+                "GASUNU",
+                "GATABA",
+                "KARINDO",
+                "KIBARI",
+                "KINYINYA",
+                "MAYANZA",
+                "MUVUMU",
+                "NYAKIBERE",
+                "NYAMUNAZI",
+                "VUMWE"
+            ],
+            "MUHWAZI": [
+                "BWOME",
+                "GATARE",
+                "KIVOGA",
+                "NYAKIBINGO",
+                "NYAKIYONGA",
+                "NYAMASENGA",
+                "NYAMITANGA",
+                "NYARUGANDA",
+                "NYARUMURI",
+                "REMBA",
+                "RUHARO",
+                "TITI"
+            ],
+            "NDEMEKA": [
+                "BUTARANGIRA",
+                "GACOKWE",
+                "GAKANGAGA",
+                "ITABA",
+                "KABUYENGE",
+                "KAVUMWE",
+                "MUSHA",
+                "NDEMEKA"
+            ],
+            "NYABITARE": [
+                "CAGA",
+                "KIGAMBA",
+                "MIGENDE",
+                "MUVUMU",
+                "MWEGEREZA",
+                "NYABIGOZI",
+                "NYABITAKA",
+                "NYABITARE",
+                "NYAKIRUNGA",
+                "NYAKIVUMU",
+                "RUBANGA",
+                "RUHUNI"
+            ],
+            "NYABITSINDA": [
+                "BIHEMBE",
+                "KIRUNGU",
+                "MAGO",
+                "MURAMBA",
+                "MUREBA",
+                "MUREHE",
+                "NDAGO",
+                "NYABITSINDA",
+                "NYAGAHANDA",
+                "NYAGITIKA",
+                "NYAMITUKWE"
+            ],
+            "RUKOBE": [
+                "ITEKA",
+                "KINANIRA",
+                "LYOGERO",
+                "MUNYINYA",
+                "NKURUBUYE",
+                "NYARUMANGA",
+                "RUKOBE",
+                "RUTONDE"
+            ]
+        },
+        "MUYINGA": {
+            "BUHINYUZA": [
+                "BUHINYUZA",
+                "KAREHE",
+                "KIBIMBA",
+                "MABAGO",
+                "NYABUCUGU",
+                "NYARUHENGERI",
+                "NYARUNAZI",
+                "RUGAZI"
+            ],
+            "BWASARE": [
+                "BUTIRABURA",
+                "BWASARE",
+                "GISHUHA",
+                "JANI",
+                "KAGUGWE",
+                "KAGUHU",
+                "KARAMA",
+                "RUKINZO"
+            ],
+            "CUMBA": [
+                "BURENZA",
+                "BUTIHINDA",
+                "BWICA",
+                "CUMBA",
+                "KIRINGANIRE",
+                "MIZUGA",
+                "NYAMIRAMBO",
+                "NYARUSANGE",
+                "RUGANIGWA"
+            ],
+            "GASAVE": [
+                "BUGUNGU",
+                "BUNYWANA",
+                "BUTIHINDA",
+                "GASAVE",
+                "GITARAMUKA",
+                "KARONGWE",
+                "KIYANGE",
+                "MURAMBA",
+                "NTOBWE"
+            ],
+            "GASORWE": [
+                "BIHOGO",
+                "GIKWIYE",
+                "KARAMBO",
+                "KARIRA",
+                "KINAMA",
+                "KIRYAMA",
+                "MASASU",
+                "RUSIMBUKO"
+            ],
+            "HIGIRO": [
+                "HIGIRO",
+                "KARIMBI",
+                "KIGOGANYA",
+                "NGOGOMO",
+                "NYARUBAMBWE",
+                "NYUNGU"
+            ],
+            "JARAMA": [
+                "BURASIRA",
+                "GIHONGO",
+                "JARAMA",
+                "KARA",
+                "NYAGISHIRU",
+                "NYANKURAZO",
+                "RUGONGO",
+                "RUVUMU"
+            ],
+            "KAYENZI": [
+                "KAYENZI",
+                "KIBONGERA",
+                "MAGENI",
+                "MUSENGA",
+                "NKOYOYO",
+                "RUSENGO"
+            ],
+            "KIREMBA": [
+                "KIREMBA",
+                "GASURU",
+                "KIMANGA",
+                "KIVUBO",
+                "KIZI",
+                "MARTYAZO"
+            ],
+            "KIYANZA": [
+                "BONERO",
+                "BUBAJI",
+                "CIYANDO",
+                "GAHEKENYA",
+                "GASENYI",
+                "GITABA",
+                "KIBONGERA",
+                "KIGAJO",
+                "KIYANZA",
+                "MUKUNGU",
+                "MUSENGA",
+                "RURTVAZO"
+            ],
+            "MUNAGANO": [
+                "BUHURANA",
+                "GATOVU",
+                "MUNAGANO",
+                "MUSENYI",
+                "NTAMBA",
+                "NYAMARUMBA",
+                "SANZWE"
+            ],
+            "MURAMA": [
+                "GASASA",
+                "KAVUMU",
+                "MUBUGA",
+                "MURAMA",
+                "MWURIRE",
+                "RUSUMO",
+                "RWABIHIRA"
+            ],
+            "MUYINGA": [
+                "BUGOMORA",
+                "BURIMA",
+                "CIBARI",
+                "GAHORORO",
+                "GITONGWE",
+                "KAREMERA",
+                "KIBOGOYE",
+                "KINYOTA",
+                "KIRYAMA",
+                "KIVOGA",
+                "KWIBUYE",
+                "MUKONI",
+                "MUYINGA",
+                "RWIMBOGO"
+            ],
+            "MWAKIRO": [
+                "KIBWIRWA",
+                "BUGONZA",
+                "BUTOBWE",
+                "GAKOMBE",
+                "GIHOZA",
+                "KABINGO",
+                "KAREHE",
+                "KIBANDE",
+                "MUYANGE",
+                "MWAKIRO"
+            ],
+            "RUGABANO": [
+                "BUKWANZI",
+                "GAHEMBA",
+                "GISUMA",
+                "KADENDE",
+                "KAVUGANGOMA",
+                "MUKUNGUZA",
+                "RUGABANO",
+                "RUKANYA",
+                "RUSHERI"
+            ],
+            "RUGARI": [
+                "BUNYWANA",
+                "GATONGATI",
+                "KIMAZI",
+                "MAHONDA",
+                "MIGOGO",
+                "RUGARI",
+                "RUTOKE",
+                "RUVIVI"
+            ]
+        },
+        "RUYIGI": {
+            "BUSORO": [
+                "BUSORO",
+                "GASENYI",
+                "KIGUSU",
+                "RUBAVU"
+            ],
+            "BUTEZI": [
+                "KIRASIRA",
+                "NKONGWE",
+                "RUGOTI",
+                "SORERO"
+            ],
+            "BWAGIRIZA": [
+                "BWAGIRIZA",
+                "GASHURUSHURU",
+                "MUNYINYA",
+                "NOMBE",
+                "RUBARAGAZA",
+                "RUTEGAMA",
+                "SENGA"
+            ],
+            "BWERU": [
+                "BWERU",
+                "GASHAWE",
+                "MASAMA",
+                "MUBAVU",
+                "NTUNDA",
+                "NZOZI"
+            ],
+            "KAYONGOZI": [
+                "BUSUMA",
+                "CAGA",
+                "KANISHA",
+                "MIBANGA",
+                "NKANDA"
+            ],
+            "KIRAMBI": [
+                "BIGOMBO",
+                "GATWARO",
+                "KIRAMBI",
+                "NYAMUGARI",
+                "NYARUNAZI",
+                "RUVYAGIRA"
+            ],
+            "MUBIRA": [
+                "GITWA",
+                "MUBIRA",
+                "MUGOGO",
+                "MUYANGE"
+            ],
+            "RUSENGO": [
+                "BUNOGERA",
+                "BURUHUKIRO",
+                "GISORO",
+                "KIRAMBI",
+                "MIGEGE",
+                "NGANJI",
+                "NYAGUTOHA"
+            ],
+            "RUYIGI": [
+                "DUTWE",
+                "GAHEMBA",
+                "GASANDA",
+                "KIGAMBA",
+                "KINYABAKECURU",
+                "NGARAMA",
+                "NYARUNAZI",
+                "RUHWAGO",
+                "RUKARAGATA",
+                "RUYIGI",
+                "SANZU"
+            ]
+        }
+    },
+    "PROVINCE DE BUJUMBURA": {
+        "BUBANZA": {
+            "BUBANZA": [
+                "BUBANZA",
+                "BUHORORO",
+                "GIKO",
+                "MATONGE",
+                "RUVUMVU"
+            ],
+            "BUVYUKO": [
+                "CIMBIZI",
+                "MUHANZA",
+                "MUHENGA",
+                "NYABITAKA",
+                "RUGUNGA",
+                "RURABO",
+                "ZINA"
+            ],
+            "KIVYUKA": [
+                "BUSIGA",
+                "GASHINGE",
+                "GATARE",
+                "KIZIBA",
+                "MUNANIRA"
+            ],
+            "MITAKATAKA": [
+                "GAHONGORE",
+                "GATURA",
+                "KAGIRIGIRI",
+                "MITAKATAKA"
+            ],
+            "MURAMBA": [
+                "CIYA",
+                "GITANGA",
+                "GITSIRA",
+                "KARINZI",
+                "KIVYIRU",
+                "MUGIMBU",
+                "MURAMBA",
+                "MWANDA",
+                "NGARA",
+                "RABIRO"
+            ],
+            "MUSIGATI": [
+                "BUHURIKA",
+                "BUKINGA",
+                "DONDI",
+                "KANAZI",
+                "KAYANGE",
+                "MPISHI",
+                "MUGOMBARIMA",
+                "MUSIGATI",
+                "NYARUSANGE"
+            ],
+            "MUYEBE": [
+                "BUBENGA",
+                "BUTAHA",
+                "MASARE",
+                "MUGOMA",
+                "MUYEBE",
+                "RUVYIMVYA"
+            ],
+            "NTAMBA": [
+                "MPINGA",
+                "NTAMBA",
+                "RUGEYO",
+                "RUSEKABUYE",
+                "RUSHIHA"
+            ]
+        },
+        "BUKINANYANA": {
+            "BUGANDA": [
+                "CUNYU",
+                "GASENYI",
+                "KABURANTWA",
+                "RUHAGARIKA"
+            ],
+            "BUHAYIRA": [
+                "BUHAYIRA",
+                "KABUYE",
+                "MUZENGA",
+                "REMERA",
+                "RUGANO"
+            ],
+            "BUMBA": [],
+            "BUZIRASAZI": [
+                "GASHEKE",
+                "GITERA",
+                "JERAMA",
+                "MARANGA",
+                "NYARURINZI"
+            ],
+            "GAHABURA": [
+                "GAHABURA",
+                "MIKONI",
+                "MURENGERA",
+                "RANGIRA",
+                "RUBAVA"
+            ],
+            "MASANGO": [
+                "KIBATI",
+                "MASANGO",
+                "MWUNGO",
+                "NYARWUMBA",
+                "SEHE"
+            ],
+            "NDAVA": [
+                "KANSEGA",
+                "MUREMERA",
+                "MWUNGUZI",
+                "NDAVA",
+                "NIMBA",
+                "NYAMITANGA"
+            ],
+            "NDORA": [
+                "BIHEMBE",
+                "BITARE",
+                "BURIMBI",
+                "GISERAMA",
+                "KABONDO",
+                "KIBAYA",
+                "MYAVE",
+                "NYAMYEHA",
+                "NYARUBUGU"
+            ],
+            "ROSENDA": [
+                "KABERE",
+                "NYAMPINDA",
+                "NYANGWE",
+                "RUSENDA",
+                "SHIMWE"
+            ]
+        },
+        "CIBITOKE": {
+            "BUHINDO": [
+                "BUHINDO",
+                "BUTEGA",
+                "KAGIMBU",
+                "KAHIRWA",
+                "KAJERAMA",
+                "KIVUMVU"
+            ],
+            "CIBITOKE": [
+                "CIBITOKE",
+                "KAGAZI",
+                "KARURAMA",
+                "MURAMBI",
+                "RUSIGA"
+            ],
+            "KIRAMIRA": [
+                "KIRAMIRA",
+                "MIHIZA",
+                "RUSORORO",
+                "RUVUMERA"
+            ],
+            "MURWI": [
+                "BUBOGORA",
+                "GITOHERA",
+                "MANEGE",
+                "MASHA",
+                "MIROMBERO",
+                "MURWI",
+                "MUSHANGA"
+            ],
+            "NGOMA": [
+                "MAHANDE",
+                "MUGIMBU",
+                "NGOMA",
+                "NYABUBUYE"
+            ],
+            "RUGOMBO": [
+                "DOGODOGO",
+                "MPARAMBO",
+                "MUNYIKA",
+                "NYAKAGUNDA",
+                "RUGEREGERE",
+                "SAMWE"
+            ],
+            "RUKANA": [
+                "GABIRO",
+                "GICACA",
+                "MUSENYI",
+                "RUHWA",
+                "RUKANA"
+            ]
+        },
+        "ISARE": {
+            "KIBUYE": [
+                "BUYIMBA",
+                "KIBUYE",
+                "NYARUKERE",
+                "RUSHA",
+                "SAGARA"
+            ],
+            "KIRAMA": [
+                "GASENYI",
+                "GATEBE",
+                "KAVYA",
+                "MUTURIRWA",
+                "RUBAYA",
+                "RUTUNDA"
+            ],
+            "MAGEYO": [
+                "BUHANDA",
+                "GITWE",
+                "KARUGAMBA",
+                "KINAMA",
+                "MAGEYO",
+                "MUHORORO",
+                "MUYABARA"
+            ],
+            "MARTYAZO": [
+                "BURENZA",
+                "BUTEGA",
+                "KANYINYA",
+                "KIGUNGA",
+                "KINYINYA",
+                "MAGARURE"
+            ],
+            "MUBIMBI": [
+                "GISAGARA",
+                "KIZIBA",
+                "MUBIRNBI",
+                "MUZAZI",
+                "NYANKUBA"
+            ],
+            "RUSHUBI": [
+                "BIBARE",
+                "CARANKA",
+                "CIRISHA",
+                "NYARURNGONGO",
+                "RUSHUBI",
+                "RUTEGAMA"
+            ],
+            "RYARUSERA": [
+                "GAKENKE",
+                "GISHUBI",
+                "KAYOYO",
+                "MUGOMERE",
+                "MUHWEZA",
+                "MWURA",
+                "ZINGA"
+            ]
+        },
+        "MPANDA": {
+            "BURINGA": [
+                "BURINGA",
+                "MPANDA",
+                "NINGA",
+                "NYESHANGA",
+                "RUHAHE"
+            ],
+            "BUTANUKA": [
+                "BUTANUKA",
+                "BUTERNBE",
+                "KANENGA",
+                "KIVYIBUSHA",
+                "RUZIBA"
+            ],
+            "GIHANGA": [
+                "BURAMATA",
+                "GIHANGA",
+                "KIZINA",
+                "MURIRA",
+                "RUMOTOMOTO"
+            ],
+            "MPANDA": [
+                "GAHWAZI",
+                "GATAGURA",
+                "GIFURWE",
+                "MASHA",
+                "NYOMVYI"
+            ],
+            "MUDUBUGU": [
+                "BUSONGO",
+                "CABIZA",
+                "GIHUNGWE",
+                "KAGWEMA",
+                "MUYANGE",
+                "RUGUNGA"
+            ],
+            "MUSENYI": [
+                "MURENGEZA",
+                "MUSENYI",
+                "NYAMABERE",
+                "RUBIRA",
+                "RUGENGE"
+            ],
+            "MUZINDA": [
+                "BUTANUKA",
+                "KIBENGA",
+                "KIRENGANE",
+                "MUTARA",
+                "MUZINDA"
+            ],
+            "RUCE": [
+                "GISEZA",
+                "KABANGA",
+                "RUCE",
+                "RUTAKE",
+                "RWAMVURWE"
+            ],
+            "RUGAZI": [
+                "BUGUME",
+                "KARAMBIRA",
+                "KAYANGE",
+                "KIBUYE",
+                "NYENKARANGE",
+                "RUGAZI"
+            ]
+        },
+        "MUGERE": {
+            "BUHANDA": [
+                "BUGONGO",
+                "BUHANDA",
+                "MASENGA",
+                "NYANKERE",
+                "NYARWEDEKA",
+                "RUKINGIRO",
+                "RUVYAGIRA"
+            ],
+            "GOMVYI": [
+                "BUBANZA",
+                "BURIMA",
+                "GAKARA",
+                "GOMVYI",
+                "KAYENGWE",
+                "MURAMBI",
+                "NTOBO",
+                "RUBANDA",
+                "RUTOVU"
+            ],
+            "KABEZI": [
+                "KABEZI",
+                "MASAMA",
+                "MIGERA",
+                "MWAZA"
+            ],
+            "KANYOSHA": [
+                "BUSORO",
+                "GISYO",
+                "KAJIJI",
+                "MUSAMA",
+                "NKENGA"
+            ],
+            "KININDO": [
+                "KIBENGA",
+                "KININDO",
+                "RUKAMO"
+            ],
+            "KIYENZI": [
+                "BUHINA",
+                "GISOVU",
+                "MUSUGI",
+                "NYAMABOKO",
+                "RUKUBA",
+                "RUVUMU"
+            ],
+            "MUBONE": [
+                "GITENGA",
+                "KIMINA",
+                "MUBONE",
+                "RUGEMBE"
+            ],
+            "MUSAGA": [
+                "GASEKEBUYE",
+                "GITARAMUKA",
+                "KAMESA",
+                "KMANIRA",
+                "MPIMBA",
+                "MUZENGA",
+                "URUMURI"
+            ],
+            "RAMBA": [
+                "GAKUNGWE",
+                "KIREMBA",
+                "MENA",
+                "RAMBA"
+            ],
+            "RUYAGA": [
+                "BIGWA",
+                "BUHONGA",
+                "BUZIGE",
+                "KABUMBA",
+                "MBOZA",
+                "MWICO",
+                "RUVAGA"
+            ],
+            "RUZIBA": [
+                "KIZINGWE",
+                "MUGERE",
+                "NGABWE",
+                "NYABUGETE",
+                "RUZIBA"
+            ]
+        },
+        "MUGINA": {
+            "BUHORO": [
+                "BUHORO",
+                "BUSESA",
+                "MAYUKI",
+                "MUKAKA",
+                "NYARUSEBEYI",
+                "RUMVYA"
+            ],
+            "BUTAHANA": [
+                "GAFUMBEGETI",
+                "GAHOMA",
+                "GAKEREKWA",
+                "MAGEYO",
+                "MUHUNGU",
+                "NYABUNGERE",
+                "RUNGOGO",
+                "RUTORERO"
+            ],
+            "MABAYI": [
+                "GITUKURA",
+                "KABERE",
+                "KIBANDE",
+                "MUKOMA",
+                "NYAGASEKE",
+                "RUSHIHA"
+            ],
+            "MUGINA": [
+                "BUTARAMUKA",
+                "BWAYI",
+                "MARUMPU",
+                "MUGINA"
+            ],
+            "NYAMAKARABO": [
+                "GITUMBA",
+                "NYAMAKARABO",
+                "NYEMPUNDU"
+            ],
+            "RUBONA": [
+                "GISUMO",
+                "KAGURUTSI",
+                "NGOMA",
+                "NYAMIHANA",
+                "RUBONA"
+            ],
+            "RUGAJO": [
+                "GITEBE",
+                "KIRINZI",
+                "MUYANGE",
+                "MWARANGABO",
+                "RUBIRIZI",
+                "RUGAJO",
+                "RUGENDO",
+                "RUSAGARARA"
+            ],
+            "RUHORORO": [
+                "GASEBEYI",
+                "MIREMERA",
+                "RUHORORO"
+            ],
+            "RUZIBA": [
+                "CAMAKOMBE",
+                "RUSHIMA",
+                "RUZIBA"
+            ]
+        },
+        "MUHUTA": {
+            "BUGARAMA": [
+                "BUGARAMA",
+                "KAGONA",
+                "KAYOMBE",
+                "NYABUNGERE"
+            ],
+            "BUSENGE": [
+                "BURAZI",
+                "BUSENGE",
+                "CANDA",
+                "GASEBEYI",
+                "GIHONDO",
+                "RUBURA"
+            ],
+            "GITAZA": [
+                "GASANGE",
+                "GITAZA",
+                "KIBINGO",
+                "MUBANGA",
+                "MUBONE",
+                "RUTUNGA"
+            ],
+            "MAGARA": [
+                "BURANGWA",
+                "CASHI",
+                "KAZIGO",
+                "MAGARA",
+                "MUGENDO",
+                "YUMA"
+            ],
+            "MUHUTA": [
+                "BURINGA",
+                "BUYENZI",
+                "GITUNDA",
+                "KIROMBWE",
+                "MUHUTA"
+            ],
+            "RUTEME": [
+                "BAMBO",
+                "MIHORORO",
+                "NYARUVAGA",
+                "RUTEME"
+            ],
+            "RUTONGO": [
+                "HIGIRO",
+                "KANZAGANYA",
+                "KIZUGA",
+                "MASARA",
+                "MURAGO",
+                "RUTONGO",
+                "RUYOBERA",
+                "SAKONGA"
+            ]
+        },
+        "MUKAZA": {
+            "BUYENZI": [
+                "KANZIGIRI",
+                "RUVUMERA",
+                "SWAHILI"
+            ],
+            "BWIZA": [
+                "BWIZA",
+                "JABE"
+            ],
+            "MUKAZA": [
+                "KABONDO",
+                "KIRIRI",
+                "MUKAZA",
+                "NGENDANDUMWE",
+                "RATIRO",
+                "ROHERO",
+                "RWEZA"
+            ],
+            "MUYIRA": [
+                "BIGOMA",
+                "COGA",
+                "KAVUMU",
+                "KIROMBWE",
+                "MIRAMA",
+                "MUYIRA",
+                "RUBIZI"
+            ],
+            "NYAKABIGA": [
+                "MUGOBOKA",
+                "MUTANGA",
+                "NYAKABIGA",
+                "RUMURI"
+            ]
+        },
+        "NTAHANGWA": {
+            "BENGA": [
+                "BENGA",
+                "KARUNGA",
+                "KWIGERE"
+            ],
+            "BUTERERE": [
+                "BUMWE",
+                "KABUSA",
+                "KIYANGE",
+                "MUBONE",
+                "MUGARURO",
+                "MUHUZA",
+                "MWEZI",
+                "MWIZERO"
+            ],
+            "CIBITOKE": [
+                "BUHURIRO",
+                "HUMURIZA",
+                "MAHORO",
+                "MUHUZA",
+                "MUTAKURA",
+                "MWIZERO",
+                "NYAMWIZA"
+            ],
+            "GATUMBA": [
+                "CUHIRO",
+                "GAHARAWE",
+                "KEZA",
+                "MAHOTERA",
+                "MURINZI",
+                "MUSHASHA",
+                "RUSIZI",
+                "VUGIZO",
+                "WARUBONDO"
+            ],
+            "GIHOSHA": [
+                "GITARE",
+                "HURIRO",
+                "KIGOBE",
+                "MUYAGA",
+                "NYABAGERE",
+                "SANGANIRO",
+                "SANGWE",
+                "TABA",
+                "WINTEREKWA"
+            ],
+            "KAMENGE": [
+                "GIKIZI",
+                "GITURO",
+                "HEHA",
+                "KAVUMU",
+                "MIRANGO",
+                "MUKOZI",
+                "SONGA",
+                "TEZA",
+                "TWINYONI",
+                "TWIZERANE"
+            ],
+            "KINAMA": [
+                "BUBANZA",
+                "BUHINYUZA",
+                "BURURI",
+                "CARAMA",
+                "GITEGA",
+                "KANGA",
+                "MUCO",
+                "MURAMVYA",
+                "MUTAGA",
+                "MUYINGA",
+                "NGOZI",
+                "RUYIGI"
+            ],
+            "KIREKURA": [
+                "BUDAHIRWA",
+                "BUGOMA",
+                "KIVOGERO",
+                "MIKANGARA",
+                "NYARUHAMA"
+            ],
+            "MUTIMBUZI": [
+                "BIGWATI",
+                "BUHOMBA",
+                "MASANGANZIRA",
+                "MUGIRIGIRI",
+                "MUTIMBUZI",
+                "MUZAZI",
+                "SAMARIRO"
+            ],
+            "NGAGARA": [
+                "GATEKA",
+                "MAHINGURIRO",
+                "MAJAMBERE",
+                "MUBANO",
+                "MUGISHA",
+                "MUHINGA",
+                "MUHIZI",
+                "NGAGARA",
+                "RUKUNDO"
+            ],
+            "NYAMBUYE": [
+                "GISHINGANO",
+                "NYAKIBANDE",
+                "NYAMBUYE"
+            ],
+            "RUBIRIZI": [
+                "GAHAHE",
+                "GAHWAMA",
+                "GASENYI",
+                "GATUNGURU",
+                "KARAMA",
+                "MUYANGE",
+                "NYABUNYEGERI",
+                "RUBIRIZI",
+                "TENGA"
+            ],
+            "RUKARAMU": [
+                "GAKUMBU",
+                "KAGERA",
+                "KAJAGA",
+                "KINYINYA",
+                "RUVYAGIRA"
+            ]
+        },
+        "RWIBAGA": {
+            "BIKANKA": [
+                "BIKANKA",
+                "KIGOZI",
+                "NDAVA"
+            ],
+            "JENDA": [
+                "BUHORO",
+                "JENDA",
+                "KANYUNYA",
+                "MUGOYI",
+                "NYARUSHANGA",
+                "RWIBAGA",
+                "VYUYA"
+            ],
+            "KANKIMA": [
+                "KIBIRA",
+                "NYAMUGARI",
+                "RUTAMBIRO"
+            ],
+            "KIGINA": [
+                "KARAMA",
+                "KIGINA",
+                "KINAMA",
+                "MUGENDO"
+            ],
+            "MATARA": [
+                "KIZUNGA",
+                "MATARA",
+                "MUKONKO",
+                "MWUMBA"
+            ],
+            "MUGONGO": [
+                "BUTAGAZWA",
+                "GISARWE",
+                "MUGONGO",
+                "MURUNGA"
+            ],
+            "MUKIKE": [
+                "MAYUYU",
+                "NYARUMANGA",
+                "RURAMBIRA",
+                "RUZIBAZI"
+            ],
+            "NYABIBONDO": [
+                "GASARARA",
+                "MAYEMBA",
+                "MBARE",
+                "MUHUHA",
+                "NYABIBONDO"
+            ],
+            "NYABIRABA": [
+                "BUBAJI",
+                "KINYAMI",
+                "MUSENYI",
+                "NYABIRABA",
+                "RARO"
+            ],
+            "RUKINA": [
+                "MUTOBO",
+                "RUHORORO",
+                "RUKINA"
+            ]
+        }
+    },
+    "PROVINCE DE BURUNGA": {
+        "BURURI": {
+            "BAMBA": [
+                "JUNGWE",
+                "KAGWA",
+                "NYAMIYAGA",
+                "NYARWAGA",
+                "RUVUMU"
+            ],
+            "BINYURO": [
+                "BUGENI",
+                "BWATEMBA",
+                "GIHINGA",
+                "GITWARO",
+                "MUBUGA",
+                "NTUNDA"
+            ],
+            "BURUNGA": [
+                "BURUNGA",
+                "KIGANDA",
+                "MUBUGA",
+                "RUKANDA"
+            ],
+            "BURURI": [
+                "BURURI",
+                "GISANZE",
+                "KIGWATI",
+                "MAHONDA",
+                "MUDAHANDWA",
+                "MUGOZI",
+                "MURAGO",
+                "RUMONYI",
+                "TONGWE"
+            ],
+            "CONDI": [
+                "GIKWAZO",
+                "KAGIMBU",
+                "KIVUBO",
+                "NYABUCOKWE",
+                "RUTOKE",
+                "SANZU"
+            ],
+            "GITSIRO": [
+                "KABWAYI",
+                "KIGUTU",
+                "KIRUNGU",
+                "MIRANGO",
+                "MUSHISHI"
+            ],
+            "KAJONDI": [
+                "GIHANGA",
+                "GIKIZI",
+                "KAJONDI",
+                "MUSENYI",
+                "RURINGANIZO"
+            ],
+            "MUHWEZA": [
+                "GIKANA",
+                "GITOBO",
+                "MUHWEZA",
+                "MUSONGATI",
+                "MWARUSI"
+            ],
+            "MUNINI": [
+                "BUHINGA",
+                "BURENZA",
+                "GAHAGO",
+                "GASENYI",
+                "GATANGA",
+                "MUNINI",
+                "MUYANGE",
+                "NYARUGERA"
+            ],
+            "MUZENGA": [
+                "BURARANA",
+                "KIREMBA",
+                "MUZIMA",
+                "NYAVYAMO",
+                "RUSHEMEZA",
+                "RWANKONA"
+            ],
+            "RUTOVU": [
+                "KIJIMA",
+                "KINYONZO",
+                "MUNYINYA",
+                "MUTANGARO",
+                "MUZENGA",
+                "RUHANDO"
+            ],
+            "VYANDA": [
+                "KAGOMA",
+                "KAREHE",
+                "KARIRIMVYA",
+                "MIGERA",
+                "NYAKABENGA",
+                "RWEZA"
+            ]
+        },
+        "MAKAMBA": {
+            "BIGINA": [
+                "BIGINA",
+                "GASENGA",
+                "KIBARA",
+                "MAYANGE",
+                "MUDATURWA",
+                "MUKINGO",
+                "MUSASA",
+                "SAMPEKE"
+            ],
+            "BUKEYE": [
+                "BUKEYE",
+                "BUSORO",
+                "GIKAMA",
+                "MURAMBI",
+                "NYAKAZI",
+                "NYARUBANGA"
+            ],
+            "CANDA": [
+                "CANDA",
+                "KIRARE",
+                "NYANKARA"
+            ],
+            "DUNGA": [
+                "DUNGA",
+                "KIGAZA",
+                "RUSOVU",
+                "SHAKA"
+            ],
+            "GATABO": [
+                "BUGA",
+                "GATABO",
+                "NKARAMANYENYE",
+                "RUTENDERI"
+            ],
+            "GISENYI": [
+                "GASAKA",
+                "GISENYI",
+                "KANZEGE",
+                "MUNONOTSI",
+                "MUSANGA",
+                "RABIRO",
+                "SIZA"
+            ],
+            "GITABA": [
+                "CUNAMWE",
+                "GITABA",
+                "KARONGE",
+                "MAHEMBE",
+                "MPINGA",
+                "MUGUTU",
+                "MURAMBI",
+                "MURANGO",
+                "MUVUMU",
+                "NYABANGWE"
+            ],
+            "KABUYE": [
+                "GIHERO",
+                "KINOSO",
+                "KIZINGOMA",
+                "NYABIGINA"
+            ],
+            "KAYOGORO": [
+                "BORERA",
+                "BUHIRWE",
+                "BUTARE",
+                "GITARAMUKA",
+                "KABIZI",
+                "KIBIMBA",
+                "MUSHASHA",
+                "MUYAGA",
+                "SWAHILI"
+            ],
+            "KIBAGO": [
+                "JIMBI",
+                "KIBAGO",
+                "KIVOGA",
+                "MBIZI",
+                "RUBIMBA",
+                "RUYANGE"
+            ],
+            "KIYANGE": [
+                "KABANGA",
+                "KIYANGE",
+                "MASASWE",
+                "MIGONGO",
+                "NYABIGINA",
+                "NYARUTUNTU",
+                "RUSUNWE"
+            ],
+            "MAKAMBA": [
+                "GITWA",
+                "KAYOBA",
+                "KIGARAMA",
+                "KIGWATI",
+                "KIRAMA",
+                "MUKENKE",
+                "MURESI",
+                "MUYOGO",
+                "NYABURUMBA",
+                "NYANKONI",
+                "RUGARAMA",
+                "RUKANKO",
+                "SWAHILI"
+            ],
+            "MUGENI": [
+                "KIYANGE",
+                "BUHEMA",
+                "BUJONDI",
+                "KIGOMAGOMA",
+                "MUGENI"
+            ],
+            "NYANGE": [
+                "MIHONGO",
+                "NDAGO",
+                "RUREMBA"
+            ],
+            "NYANTAKARA": [
+                "GITABA",
+                "MUGEREGERE",
+                "MUGURUKA",
+                "NYANTAKARA"
+            ]
+        },
+        "MATANA": {
+            "GASIBE": [
+                "BITEZI",
+                "GITANGA",
+                "KINYINYA",
+                "NTEGA",
+                "SAKINYONGA"
+            ],
+            "GISARENDA": [
+                "BUTWE",
+                "GISARENDA",
+                "MAHANGO",
+                "RUZIRA"
+            ],
+            "KIBEZI": [
+                "DONGE",
+                "KIBEZI",
+                "MOSHO",
+                "MPOTA",
+                "MUTOBO"
+            ],
+            "KIRYAMA": [
+                "GAHANDA",
+                "KINWA",
+                "KIRYAMA",
+                "MUTSINDA",
+                "RUTUNDWE",
+                "RWEGO"
+            ],
+            "KIVUMU": [
+                "GAKARANKA",
+                "KIVUMU",
+                "MUNINI"
+            ],
+            "MAHWA": [
+                "KAMPEZI",
+                "MAHWA",
+                "NDAVA",
+                "NYABIKENKE"
+            ],
+            "MATANA": [
+                "BIHANGA",
+                "GISISYE",
+                "MATANA",
+                "MUGANO"
+            ],
+            "MUGAMBA": [
+                "BURASIRA",
+                "COMA",
+                "NTENTAMAZA",
+                "NYATUBUYE",
+                "RUKERE",
+                "TABA"
+            ],
+            "MUHEKA": [
+                "MUHEKA",
+                "MUSENYI",
+                "TABA"
+            ],
+            "MWUMBA": [
+                "GITARA",
+                "GITARAMUKA",
+                "GOZI",
+                "MWUMBA"
+            ],
+            "NDAGO": [
+                "JENDA",
+                "NDAGO"
+            ],
+            "NYAGASASA": [
+                "MUBIRA",
+                "NDENGO",
+                "NYAKIGANO",
+                "NYAMUGARI",
+                "RUHINGA",
+                "RUKO"
+            ],
+            "RUVUMVU": [
+                "RUSAMA",
+                "TARA",
+                "YENGERO"
+            ],
+            "SONGA": [
+                "KIGABIRO",
+                "MUZAMBA",
+                "SONGA"
+            ],
+            "VYUYA": [
+                "GATAKA",
+                "KIRINZI",
+                "MUGOMERA",
+                "NYAKIMONYI",
+                "VYUYA"
+            ]
+        },
+        "MUSONGATI": {
+            "BUTEZI": [
+                "BUHOGO",
+                "BUTEZI",
+                "KABINGO",
+                "KIBIMBA",
+                "MUTWANA",
+                "MWEBEYA",
+                "NKANKA",
+                "RUBANGA",
+                "SHASHA"
+            ],
+            "GAKUNGU": [
+                "GAKUNGU",
+                "MUGOMBWA",
+                "MURARA",
+                "MUREMBERA",
+                "MWANGO",
+                "NGOMANTE",
+                "NVAMATEKE",
+                "NYABAKARA"
+            ],
+            "GATAKAZI": [
+                "GATAKAZI",
+                "KAGUNGA",
+                "MAGANAHE",
+                "RUSUNU",
+                "YOVE"
+            ],
+            "GIHARO": [
+                "BAYAGA",
+                "BUKENO",
+                "GIHARO",
+                "GITANGA",
+                "KANYERERWE",
+                "MURA",
+                "MUSENYI",
+                "NKURVE"
+            ],
+            "KAYERO": [
+                "GIHERA",
+                "GITABA",
+                "JURAGATI",
+                "KAYOVE",
+                "MUNYIKA",
+                "MUSOTERA",
+                "NGARAMA",
+                "NYAMIYAGA",
+                "RORERO"
+            ],
+            "KIGUHU": [
+                "BURANGA",
+                "GASASA",
+                "KIGUHU",
+                "MBUYE",
+                "MIHAMA",
+                "NYAKABANDA",
+                "NYAKAZU"
+            ],
+            "MPINGA": [
+                "BUTAMBARA",
+                "BUTAMYA",
+                "GIHINGA",
+                "KAGOMA",
+                "KIBANDA",
+                "KIGAMBA",
+                "MAGANAHE",
+                "MPINGA",
+                "MUGANZA"
+            ],
+            "MUGONDO": [
+                "BAYUMBU",
+                "GASENGA",
+                "GASOZI",
+                "MUGONDO",
+                "NGARA",
+                "NTONZI",
+                "RASA",
+                "RUTOKE"
+            ],
+            "MUSONGATI": [
+                "BUHINGA",
+                "GIHETA",
+                "KAMARAMAGAMBO",
+                "NYABIGOZI",
+                "NYABISINDU",
+                "RUNYONI"
+            ],
+            "MUZYE": [
+                "BUYAGA",
+                "GATONGA",
+                "MUREHE",
+                "MUZYE",
+                "NYEMBUYE",
+                "SHEMBE"
+            ],
+            "NGOMA": [
+                "CERO",
+                "MAKAKWE",
+                "MUNGWA",
+                "MUNYWERO",
+                "MUSAGARA",
+                "NGOMA",
+                "NYABIBUYE"
+            ],
+            "SHANGA": [
+                "GISASA",
+                "KARERA",
+                "MABAWE",
+                "MBUZA",
+                "NYANGAZI",
+                "NYANZA",
+                "RUGUNGA",
+                "SHANGA"
+            ]
+        },
+        "NYANZA": {
+            "GISHIHA": [
+                "JONGWE",
+                "KIYAZI",
+                "MUTOBO",
+                "NYARUBANO",
+                "RURAMBIRA",
+                "RUTEGAMA"
+            ],
+            "GITARA": [
+                "BIKOBE",
+                "BUDAKETWA",
+                "MUSENYI",
+                "NYAMUGARI",
+                "RUVUGA"
+            ],
+            "KABONGA": [
+                "GASABA",
+                "GISENGA",
+                "KABONGA",
+                "MUKEREZI",
+                "NYABIGINA"
+            ],
+            "KAYOGORO": [
+                "BUKUNDA",
+                "BURIMA",
+                "KARINZI",
+                "KIGAMBA",
+                "MIVO",
+                "MUBONDO",
+                "NYABITABO"
+            ],
+            "KAYOVE": [
+                "GAHANDU",
+                "GIKUZI",
+                "MARTYAZO",
+                "MAZURU",
+                "MURINDA",
+                "NDOBA"
+            ],
+            "KAZIRABAGENI": [
+                "BINIGANYI",
+                "BUHEKA",
+                "KAZIRABAGENI",
+                "KIDEREIZE"
+            ],
+            "MABANDA": [
+                "GIKOMBE",
+                "GIKURAZO",
+                "KIBIMBA",
+                "MABANDA",
+                "MARA",
+                "MUDATURWA",
+                "MUSHASHA",
+                "MUTWAZI",
+                "NKONDO",
+                "NYABUSUNZU",
+                "SAGARA",
+                "SAMVURA"
+            ],
+            "MPINGA": [
+                "GITABA",
+                "KAGEGE",
+                "KIGAMBA",
+                "MUDENDE",
+                "RUBANDA"
+            ],
+            "MUKUBANO": [
+                "KABO",
+                "MUGUMURE",
+                "MUKUBANO",
+                "RUVUMERA"
+            ],
+            "MUKUNGU": [
+                "MUKIMBA",
+                "MUKUNGU",
+                "RIMBO",
+                "RUBINDI"
+            ],
+            "MUYANGE": [
+                "MUYANGE",
+                "MWIMBIRO",
+                "NYABUTARE",
+                "RANGI",
+                "RUVYAGIRA"
+            ],
+            "NYANZA": [
+                "BOGORWA",
+                "BUKEYE",
+                "BUKEYE",
+                "GITUNDA",
+                "KABONDO",
+                "KIGEMBEZI",
+                "MUGERAMA",
+                "MVUGO",
+                "NGORO",
+                "NYAMIRONGO",
+                "SANGANIRO",
+                "SWAHILI"
+            ],
+            "VUGIZO": [
+                "MBIZI",
+                "HIGIRO",
+                "KARONGE",
+                "KIGOMBE",
+                "MUGU",
+                "NYAMIRINZI",
+                "RABIRO"
+            ]
+        },
+        "RUMONGE": {
+            "BURAMBI": [
+                "BISAKA",
+                "BUSAGA",
+                "GAHINDA",
+                "GITARAMUKA",
+                "RWANIRO"
+            ],
+            "BURUHUKIRO": [
+                "GITWE",
+                "KARAGARA",
+                "MUHANDA",
+                "MURAMBI",
+                "NYAGASAKA"
+            ],
+            "BUYENGERO": [
+                "KANYINYA",
+                "MABANZA",
+                "MUJIGO",
+                "NKIZI",
+                "RUNVINYA"
+            ],
+            "GATETE": [
+                "BUSEBWA",
+                "GATETE",
+                "MUGARA",
+                "MUTAMBARA"
+            ],
+            "KIGWENA": [
+                "MAYENGO",
+                "CABARA",
+                "GASHASHA",
+                "KANENGE",
+                "NYAKUGUMA"
+            ],
+            "KIZUKA": [
+                "GATWE",
+                "KAGONGO",
+                "KIZUKA",
+                "MIBANDA",
+                "MWANGE"
+            ],
+            "MARAMVYA": [
+                "BUSURA",
+                "GISENYI",
+                "GISHIHA",
+                "MAGANA",
+                "MARAMVYA",
+                "MUZI"
+            ],
+            "MARIZA": [
+                "BUHINYUZA",
+                "BUYENZI",
+                "RUMONYI",
+                "RUTWENZI"
+            ],
+            "MINAGO": [
+                "KARONKE",
+                "MINAGO",
+                "MUHUZU",
+                "MUTURIRWA",
+                "RUTUMO"
+            ],
+            "MUDENDE": [
+                "GASENYI",
+                "KINAMA",
+                "KIRAMA",
+                "MUDENDE",
+                "SEBEVI"
+            ],
+            "MUZENGA": [
+                "BANDA",
+                "GITSINDA",
+                "KARAMBI",
+                "NYACAMBUKO",
+                "NYAMURUNGA",
+                "RUBIRIZI"
+            ],
+            "RUMONGE": [
+                "BIRIMBA",
+                "GIHWANYA",
+                "ITEBA",
+                "KANYENKOKO",
+                "MUGOMERE",
+                "NKAYAMBA",
+                "RUKINGA",
+                "SWAHILI"
+            ],
+            "RUSABAGI": [
+                "GAKONKO",
+                "GATOBO",
+                "GITABA",
+                "GITONGWE",
+                "MURARA",
+                "MURENGE"
+            ]
+        },
+        "RUTANA": {
+            "BUKEMBA": [
+                "BUKEMBA",
+                "GIHOFI",
+                "KABANGA",
+                "MURAMA"
+            ],
+            "BUTARE": [
+                "BUGIGA",
+                "BUTARE",
+                "MUYOMBWE",
+                "RUBANGA",
+                "RURANGA"
+            ],
+            "GITABA": [
+                "BUGUNGA",
+                "BUTA",
+                "GASAKUZA",
+                "GATERAMA",
+                "GATONGATI",
+                "GITABA",
+                "KINGANDA",
+                "MARAMVYA",
+                "MIKA",
+                "MUNGWA",
+                "NYAMURE",
+                "NYANZUKI",
+                "RUREGEYA"
+            ],
+            "GITANGA": [],
+            "KINZANZA": [
+                "CUNDA",
+                "KABAGO",
+                "KABANGA",
+                "KINZANZA",
+                "KIVOMA",
+                "MARAMVYA",
+                "NYAMABUYE",
+                "RUKOBE"
+            ],
+            "KIVOGA": [
+                "GITARAMUKA",
+                "KIVOGA",
+                "MATUTU",
+                "MUSENYI",
+                "NYARUBIMBA",
+                "RAMVYA"
+            ],
+            "NYAKUGUMA": [
+                "GISENYI",
+                "MUSONGATI",
+                "MUTSINDOZI",
+                "MUYANGE",
+                "NGOMA",
+                "NYAGISAMBWE",
+                "NYAKUGUMA",
+                "SAMAHUGE"
+            ],
+            "RONGERO": [
+                "BUTAMBARA",
+                "BUTOVYI",
+                "KARINZI",
+                "KIBINZI",
+                "MWAYI",
+                "NTUKU",
+                "RONGERO",
+                "RUSHEMEZA",
+                "RUSUNU"
+            ],
+            "RUTANA": [
+                "GAHUNA",
+                "GAKOBE",
+                "GASERI",
+                "GIFUNZO",
+                "JOMATI",
+                "KARIBU",
+                "KARINDO",
+                "KAYOVE",
+                "KIGWATI",
+                "MAJAMBERE",
+                "MIKURIRA",
+                "MUGEMBE",
+                "NYARUBERE",
+                "RONGERO",
+                "RUSHUNGURA",
+                "SHOTI"
+            ]
+        }
+    },
+    "PROVINCE DE BUTANYERERA": {
+        "BUSONI": {
+            "BAZIRO": [
+                "BAZIRO",
+                "BUCANA",
+                "GIHINGA",
+                "KIVUMU",
+                "MAREMBO",
+                "MIRWA"
+            ],
+            "BUGORORA": [
+                "BUGORORA",
+                "BUHEVYI",
+                "KADUDURI",
+                "KIBONOBONO",
+                "MUTARISHWA"
+            ],
+            "BUHORO": [
+                "BUHORO",
+                "BUNYWERA",
+                "KARAMBO",
+                "MINYAGO",
+                "RUSARA"
+            ],
+            "BUSONI": [
+                "BURARA",
+                "GATARE",
+                "GATETE",
+                "KIGOMA",
+                "KIVO",
+                "MUNAZI",
+                "NYAKIZU"
+            ],
+            "BWAMBARANGWE": [
+                "BUDAHUNGA",
+                "BUTEGANA",
+                "KABIRIZI",
+                "KABUYENGE",
+                "MUKENKE"
+            ],
+            "CUMBA": [
+                "BURWANA",
+                "CUMBA",
+                "NKOMERO",
+                "TONGA"
+            ],
+            "GISENYI": [
+                "GISENYI",
+                "HIGIRO",
+                "KIBONDE",
+                "MAREMBO",
+                "MUHUZU",
+                "MURAMBI",
+                "NYABISINDU",
+                "RUGARAMA",
+                "RWIBIKARA"
+            ],
+            "GITOBE": [
+                "BUTAHANA",
+                "BUTIHINDA",
+                "GAHOSHA",
+                "GASUGA",
+                "RUNGAZI"
+            ],
+            "KABANGA": [
+                "BUHIMBA",
+                "BURINGA",
+                "KABANGA",
+                "KARAMBO",
+                "KIDIDIRI",
+                "RURENDE"
+            ],
+            "KIMEZA": [
+                "GASAVE",
+                "KIBAZI",
+                "KIMEZA",
+                "MUGONGO",
+                "RUVENZI"
+            ],
+            "MUKERWA": [
+                "KAGEGE",
+                "KIRAVUMBA",
+                "MUGOBE",
+                "MUKERWA",
+                "MUNYINYA",
+                "RENGA",
+                "RUNYINYA"
+            ],
+            "MURORE": [
+                "GATEMERE",
+                "MURORE",
+                "NYABUGENI",
+                "RURIRA",
+                "RUTABO",
+                "RUYAGA"
+            ],
+            "NYAGISOZI": [
+                "GITETE",
+                "KUMANA",
+                "MUVYUKO -",
+                "MUYANGE",
+                "NYAGISOZI",
+                "NYANGE",
+                "RUHEHA",
+                "SIGU"
+            ],
+            "NYENZI": [
+                "MUBUGA",
+                "NGOMA",
+                "NYENZI",
+                "RUHONGORE"
+            ],
+            "SHORE": [
+                "BIGOMBO",
+                "COGA",
+                "SANTUNDA",
+                "SHORE"
+            ]
+        },
+        "KAYANZA": {
+            "JENE": [
+                "JENE",
+                "KIBUBA",
+                "KIGERI",
+                "MUGOYI",
+                "MUTANA",
+                "NGOMA",
+                "RUHINGA",
+                "RUSAMBI",
+                "RYAMUKONA",
+                "SONGORE",
+                "YANDARO"
+            ],
+            "KABARORE": [
+                "CAGUKA",
+                "GIKINGO",
+                "KIDUNDUN",
+                "KIREHE",
+                "KIVUVU",
+                "MUGERA",
+                "MUGONGO",
+                "MUNEGE",
+                "NYAMISAGARA"
+            ],
+            "KABUYE": [
+                "BENGA",
+                "KINYAMUKIZI",
+                "KINZOBE",
+                "MARURI",
+                "MIGEGE",
+                "MPANGA",
+                "NTARAMBO",
+                "NYABIKARANKA",
+                "NYANGWE",
+                "RYIRENGEYE",
+                "SHIKANKONI"
+            ],
+            "KAYANZA": [
+                "BUBEZI",
+                "CUKIRO",
+                "GAHAHE",
+                "KARINZI",
+                "KINGA",
+                "KIREMA",
+                "MIHIGO",
+                "MURAGO",
+                "MUSAVE",
+                "MWENDO",
+                "NYABIHANGA"
+            ],
+            "MPARAMIRUNDI": [
+                "BIGERA",
+                "CENDAJURU",
+                "GAHINI",
+                "GITEMEZI",
+                "KINYAMI",
+                "MAGANA",
+                "MAKOMBE",
+                "MIHAMA",
+                "MPARAMIRUNDI",
+                "MUNYANGE",
+                "MUTSMDA",
+                "NYAMISEBO",
+                "TUBIRI"
+            ],
+            "MURIMA": [
+                "CANZARA",
+                "GACU",
+                "GIHORORO",
+                "KAVUMU",
+                "KIBINGO",
+                "MAGAMBA",
+                "MURIMA",
+                "NKUBA",
+                "RUVOMO",
+                "RWINTARE"
+            ],
+            "MURUTA": [
+                "BUSAMBO",
+                "BUZIRAGUHINDWA",
+                "KARUNYINYA",
+                "KAVOGA",
+                "MANINI",
+                "MURUTA",
+                "MYUGARIRO",
+                "NYAMIYOGORO",
+                "REMERA",
+                "YANZA"
+            ],
+            "NKONGE": [
+                "CAMPAZI",
+                "GISHUBI",
+                "MIKUBA",
+                "MUTANA",
+                "NKONGE",
+                "NYAKIBARI",
+                "RUVUMU"
+            ],
+            "NYABIHOGO": [
+                "GITWA",
+                "MUHWEZA",
+                "NEMBA",
+                "NYABIHOGO",
+                "RUHANDE"
+            ],
+            "RUGAZI": [
+                "BUVUMO",
+                "BUYUMPU",
+                "DUSASA",
+                "GASHIRU",
+                "GISAGARA",
+                "KIBATI",
+                "TONDERO",
+                "YANZA"
+            ],
+            "RUKERE": [
+                "CARATSI",
+                "KARAMA",
+                "MANGA",
+                "RANDA",
+                "RORERO",
+                "RUHORORO",
+                "RUKERE",
+                "RUNYINYA",
+                "RUTEGA"
+            ],
+            "RWEGURA": [
+                "KASEREGE",
+                "KIBAKWE",
+                "KIBAYA",
+                "MPFUNDA",
+                "MUGANZA",
+                "RWAGONGWE",
+                "RWEGURA"
+            ]
+        },
+        "KIREMBA": {
+            "BIRAMBI": [
+                "BUHIGIRANKA",
+                "GASHINGWE",
+                "GATWE",
+                "KIGINA",
+                "KINYOVU",
+                "MARTYAZO",
+                "MASAMA",
+                "MUREMERA",
+                "MUSHONGE",
+                "RURAMA",
+                "SHINGE",
+                "SHOZA"
+            ],
+            "BUGINA": [
+                "BITAGAZWA",
+                "BUNOGERA",
+                "KIBUYE",
+                "KIDASHA",
+                "KIVOGA",
+                "MIGONGO",
+                "NKOMERO",
+                "NYABIKENKE",
+                "NYAMAROBE"
+            ],
+            "CINDONYI": [
+                "BISIGA",
+                "KAGOTI",
+                "KIDASHA",
+                "KIRUNGU",
+                "NYAMBO",
+                "RAGWE",
+                "RUBAYA",
+                "RUSAVE"
+            ],
+            "GAKERE": [
+                "CAYI",
+                "GAKERE",
+                "KIBANDE",
+                "KIBEZI",
+                "KIREMERA",
+                "KIYANGE",
+                "MUNAGANO",
+                "NGERAMIGONGO",
+                "RUVUMU"
+            ],
+            "GIHETA": [
+                "BIHANGARE",
+                "BITAMBWE",
+                "CONGORI",
+                "GICUMBI",
+                "KIDOBORI",
+                "MASAMA",
+                "MUHUZO",
+                "NYAMURENGE"
+            ],
+            "KIREMBA": [
+                "MASASU",
+                "CAGWA",
+                "GAHORORO",
+                "GATWARO",
+                "GISUKA",
+                "GITARO",
+                "KIREMBA",
+                "MUGERERA",
+                "MUSANGA",
+                "RUHAMA",
+                "RUYUMPU",
+                "RWIMBOGO"
+            ],
+            "MARANGARA": [
+                "BURENGE",
+                "GISEKURO",
+                "KAGINA",
+                "KIGOMA",
+                "KIGUFI",
+                "KIZENGA",
+                "MAKABA",
+                "NDIHWE",
+                "NYAKIBARI",
+                "NYAMUGARI",
+                "NYANZA",
+                "RURAMBA"
+            ],
+            "MUSASA": [
+                "BUHAMA",
+                "BUTARE",
+                "CANAMO",
+                "KABANGA",
+                "KABARI",
+                "KAGARARNA",
+                "MASORO",
+                "MUFIGI",
+                "MUSASA",
+                "RUHATA",
+                "RUTOBO"
+            ],
+            "NYAMUGARI": [
+                "BURENZA",
+                "GIKORNERO",
+                "HIGIRO",
+                "MUTARA",
+                "NYUNZWE",
+                "RENGA",
+                "RONDA",
+                "RUGOMBA"
+            ],
+            "NYAMURENZA": [
+                "GASEGERWA",
+                "GICU",
+                "GIKINGO",
+                "GITARE",
+                "KAGANDA",
+                "KAGORNA",
+                "KAJAGA",
+                "MUBUNGERE",
+                "MUGENDE",
+                "NVARUSANGE",
+                "NYABIKENKE"
+            ]
+        },
+        "KIRUNDO": {
+            "BUGABIRA": [
+                "GACAMIRINDI",
+                "NTAHO",
+                "RUHEHE",
+                "RUSUGI"
+            ],
+            "BUKUBA": [
+                "BWINYANA",
+                "CANZIKIRO",
+                "GAHE",
+                "MURAMBA",
+                "MUYEBE",
+                "NYABIHANGA",
+                "NYAGATOVU",
+                "RWISURI"
+            ],
+            "CENDAJURU": [
+                "KABIRIZI",
+                "KIZIBA",
+                "CANIKA",
+                "CENDAJURU",
+                "KIGOBE",
+                "NGERE",
+                "NYAMISAGARA",
+                "RWAMIKORE"
+            ],
+            "CEWE": [
+                "CERU",
+                "CEWE",
+                "RUKURAMIGABO",
+                "RUNVONZA"
+            ],
+            "GASHINGWA": [
+                "BURARANA",
+                "GASHINGWA",
+                "KAVUMU",
+                "KIRARO",
+                "KIRIMA",
+                "MARTYAZO",
+                "NYAKIBANDA",
+                "NYAMIVUMA",
+                "NYAMYUMBA",
+                "RUGERI"
+            ],
+            "GIHOSHA": [
+                "GAKANA",
+                "GIHOSHA",
+                "KINYANGURUBE",
+                "MUTARA",
+                "MWENYA",
+                "RUGERO",
+                "SHINGE"
+            ],
+            "GIKUYO": [
+                "BUGERA",
+                "BUSENYI",
+                "CUMVA",
+                "GIKUYO",
+                "KANYINYA",
+                "KARAMAGI",
+                "MATAKA",
+                "RAMBO"
+            ],
+            "KAVOMO": [
+                "KAVOMO",
+                "KIREKA",
+                "KIYANZA",
+                "MURAMBA",
+                "YARANDA"
+            ],
+            "KIGINA": [
+                "GATURANDA",
+                "GITORONGERO",
+                "KARISHA",
+                "KIGINA",
+                "NYABIKENKE"
+            ],
+            "KIGOMA": [
+                "KIGOMA",
+                "MUYANGE",
+                "NYAMATA",
+                "RUGANDO",
+                "RUGASA",
+                "SARUDUHA",
+                "SHENGA"
+            ],
+            "KIRI": [
+                "CIMO",
+                "KIRI",
+                "MUBUGA",
+                "MUGOMBWA",
+                "MUNYINYA",
+                "NGARAGU",
+                "NTEMBE"
+            ],
+            "KIRUNDO": [
+                "BUSHAZA",
+                "KAVOGERO",
+                "KUMAHORO",
+                "MURAMA",
+                "RUPFUNDA",
+                "WINDORA"
+            ],
+            "KIYONZA": [
+                "CINDONYI",
+                "CINUMA",
+                "GASAGARA",
+                "KIYONZA",
+                "NINDA",
+                "NUNGA",
+                "NYAKARAMA",
+                "RUBUGA",
+                "RUTAMO"
+            ],
+            "MUGENDO": [
+                "BURINGANIRE",
+                "CARUBAMBO",
+                "KINYOVU",
+                "MAKOMBE",
+                "MARIZA",
+                "MUGENDO",
+                "NTANGO",
+                "RUTAGARA",
+                "SASA"
+            ],
+            "MURUNGURIRA": [
+                "GITWENZI",
+                "KAMENYA",
+                "KANYAGU",
+                "KIGINA",
+                "MURUNGURIRA",
+                "SUSA"
+            ],
+            "NTEGA": [
+                "GASAVE",
+                "KIGAGA",
+                "MIHIGO",
+                "MONGE",
+                "NTEGA",
+                "NYABISINDU",
+                "NYEMERA",
+                "RUGESE"
+            ],
+            "NYAMABUYE": [
+                "BWIZA",
+                "GITWE",
+                "KAMWAYI",
+                "MUYUMPU",
+                "NYAMABUYE",
+                "RUKONDOKONDO",
+                "RYAGIHANA"
+            ],
+            "RUNYANKEZI": [
+                "BUGORORA",
+                "GISITWE",
+                "MWENDO",
+                "NGENDO",
+                "RUKORE",
+                "RUNVANKEZI"
+            ],
+            "RUSHUBIJE": [
+                "GATWE",
+                "KANABUGIRI",
+                "MUYINZA",
+                "NKORWE",
+                "NYAKIBINGO",
+                "RUSHUBIJE",
+                "RWIMBOGO"
+            ],
+            "VUMBI": [
+                "BUTSIMBA",
+                "GASURA",
+                "GIKOMERO",
+                "KABUYE",
+                "MBASI",
+                "NYABIKENKE",
+                "RWIMANZOVU",
+                "SHORORO",
+                "VUMBI"
+            ]
+        },
+        "MATONGO": {
+            "BANGA": [
+                "BANGA",
+                "BIHUNGE",
+                "MATONGO",
+                "MPEMBA",
+                "MUNINI",
+                "MURAMBI",
+                "MUTARURE",
+                "NYAKIBINGO",
+                "RUDEHE"
+            ],
+            "BURARANA": [
+                "BURARANA",
+                "BUTUHURANA",
+                "BWISANGE",
+                "KIJURI",
+                "MIKAMBA",
+                "NYARURAMBI",
+                "RUVUMU"
+            ],
+            "BUSANGANA": [
+                "BURARANA",
+                "BUSANGANA",
+                "BUSEKERA",
+                "GASHISHIMA",
+                "KIGEREKA",
+                "NYAMBO",
+                "RUSHA",
+                "RWANTSINDA"
+            ],
+            "BUTAGANZWA": [
+                "BUSOKOZA",
+                "GAHISE",
+                "GATABO",
+                "MUFUMYA",
+                "MUREMERA",
+                "NKANGO",
+                "NYARURAMA",
+                "RUKAMBURA"
+            ],
+            "GATARA": [
+                "GAKENKE",
+                "GIHORORO",
+                "KARAMBI",
+                "KIVURUGA",
+                "MUHINGIRA",
+                "MURAGO",
+                "NYARURAMBI",
+                "RUHENGERI"
+            ],
+            "KABUYE": [
+                "CAMIZI",
+                "GITWE",
+                "KABUYE",
+                "KINYOVU",
+                "MUNYINYA",
+                "MUSONGE",
+                "NTEKO",
+                "RUKOMA"
+            ],
+            "MBIRIZI": [
+                "KANYANKURU",
+                "KARURUSI",
+                "KIBARIBARI",
+                "KIBAYI",
+                "KIBENGA",
+                "MBIRIZI",
+                "MUDUSI",
+                "MUNINI",
+                "RUBAGABAGA"
+            ],
+            "NGORO": [
+                "GISYO",
+                "GITWENGE",
+                "KABUNGO",
+                "KIGUME",
+                "MIGENDE",
+                "NGENDO",
+                "NGORO",
+                "NTEKO",
+                "RWANKUBA",
+                "SHINYA"
+            ],
+            "NINGA": [
+                "BUMBA",
+                "GIKUNGERE",
+                "MUNYINYA",
+                "NINGA",
+                "RUGAMA"
+            ],
+            "NYABIBUYE": [
+                "KIGARAMA",
+                "KIGWANDI",
+                "KIRYAMA",
+                "MUSEMA",
+                "NYABIBUYE",
+                "SHEMBATI"
+            ],
+            "RUGANZA": [
+                "BANDAGA",
+                "BURENGO",
+                "BWAYI",
+                "GASARE",
+                "KIBAVU",
+                "KIVUMU",
+                "MUGANZA",
+                "MVUMVU",
+                "NGORO",
+                "NYARUMANGA",
+                "RUGANZA"
+            ]
+        },
+        "MUHANGA": {
+            "BISHA": [
+                "BISHA",
+                "BISHURI",
+                "GATARE",
+                "KABUYE",
+                "KAREHE",
+                "NYABITWE",
+                "NYAMONDE",
+                "RUBIRIZI",
+                "TARA"
+            ],
+            "GAHETA": [
+                "BUTANYERERA",
+                "GACOKWE",
+                "GIPFUVYA",
+                "KARAMA",
+                "MUZUMURE",
+                "NYABIYOGI"
+            ],
+            "GAHOMBO": [
+                "BUSINDE",
+                "BUTEZI",
+                "GAHOMBO",
+                "GAKURO",
+                "GISHUNZI",
+                "KARINZI",
+                "KINYONGA",
+                "KIVOGA",
+                "KIYANGE",
+                "MIKONI",
+                "RUKAGO",
+                "RUZINGATI"
+            ],
+            "GIKOMERO": [
+                "GIKOMERO",
+                "KAGURUKA",
+                "KIGURUKA",
+                "KIRAHAMIRA",
+                "MUSAGARA",
+                "RUBUNGU",
+                "RUSAVE"
+            ],
+            "MIBAZI": [
+                "CEYEREZI",
+                "GASENYI",
+                "GATOZO",
+                "KANYUNDO",
+                "MASANZE",
+                "MBOGWE",
+                "MIBAZI",
+                "NDAVA",
+                "NYAMWERA",
+                "SAKINYINYA"
+            ],
+            "MUBOGORA": [
+                "BUSHOKA",
+                "GATURA",
+                "GISARA",
+                "GITARNO",
+                "KIVUZO",
+                "MUBOGORA",
+                "NYARNITANGA",
+                "NYARURARNBI",
+                "RUBANGA",
+                "RUSHUBI"
+            ],
+            "MUHANGA": [
+                "GAHARO",
+                "GASHIBUKA",
+                "KIBIMBA",
+                "MBABA",
+                "MUHANGA",
+                "MUSARNA",
+                "MWENDO",
+                "NGORNA",
+                "RUGARNBA",
+                "RUSHENZA"
+            ],
+            "NZEWE": [
+                "BIGUGO",
+                "BUTWE",
+                "GASAVE",
+                "JIRNBI",
+                "KAVUVUMA",
+                "KAVUVURNA",
+                "MWENENE",
+                "NZEWE",
+                "RUKANU",
+                "SHURUGUMYA"
+            ],
+            "RANGO": [
+                "GIHORORO",
+                "GITIBU",
+                "NYABIBUYE",
+                "NYARUSANGE",
+                "RAMA",
+                "RANGO",
+                "RUHINGA"
+            ]
+        },
+        "NGOZI": {
+            "BUHIGA": [
+                "BUSORO",
+                "GAHWAZI",
+                "GAKECERI",
+                "KINYANA",
+                "MAKOMBE",
+                "MASAMA"
+            ],
+            "BUSIGA": [
+                "BITAMBWE",
+                "CAGA",
+                "KIDIDIRI",
+                "KIGUFI",
+                "MIHIGO",
+                "MUREMERA",
+                "MUTUMBA",
+                "MUYOGORO",
+                "NYANGE",
+                "RUBARI",
+                "RUGORI",
+                "RWANYEGE"
+            ],
+            "BUYE": [
+                "BUYE",
+                "HAYIRO",
+                "MUREMERA",
+                "MUSHITSI",
+                "NYARUGUNDA",
+                "NZOVE"
+            ],
+            "GATSINDA": [
+                "BUHANDA",
+                "BUZIRAGAHAMA",
+                "GATSINDA",
+                "GITUNDWE",
+                "KAYANZA",
+                "KIBINDI",
+                "MURAMA",
+                "RUKURAZO",
+                "RWARANGABO"
+            ],
+            "MAKABA": [
+                "GIHOMA",
+                "KIVUZO",
+                "MAKABA",
+                "NKERO",
+                "RWAHIRWA",
+                "SABANERWA"
+            ],
+            "MIVO": [
+                "CIGUMIJE",
+                "GASEBEYI",
+                "GITWENZI",
+                "HINA",
+                "KAMBATI",
+                "KIRURI",
+                "MIRANGO",
+                "MIVO",
+                "MWUNGERE"
+            ],
+            "MUBUGA": [
+                "BWIZA",
+                "GAHENGERI",
+                "KAVUMU",
+                "KAYOGORO",
+                "MUBUGA",
+                "NYARUNTANA",
+                "SARE",
+                "SHANGO"
+            ],
+            "MUGOMERA": [
+                "BURIMA",
+                "KIMENYI",
+                "MUGOMERA",
+                "NTAHO",
+                "NYABIHANGA",
+                "NYANZA",
+                "RUHONGORE"
+            ],
+            "MWUMBA": [
+                "BUGORORA",
+                "GAKENKE",
+                "GIHAMA",
+                "GITASI",
+                "KABASAZI",
+                "KAGOZI",
+                "KARUNGURA",
+                "NTEMBE"
+            ],
+            "NGOZI": [
+                "CAMUGANI",
+                "GABIRO",
+                "GISAGARA",
+                "KANYAMI",
+                "KINYAMI",
+                "MUREMERA",
+                "RUBUYE",
+                "RUSUGUTI",
+                "SHIKIRO"
+            ],
+            "RUKECO": [
+                "GATIKA",
+                "KAVUMU",
+                "KIMAGARA",
+                "MPONDOGOTO",
+                "MURAMBI",
+                "NYABIZINU",
+                "RUMBAGA"
+            ],
+            "RWABIRIRO": [
+                "BURENZA",
+                "BUTAGANDA",
+                "CAHI",
+                "KABATAHA",
+                "RWABIRIRO"
+            ]
+        },
+        "TANGARA": {
+            "GASEZERWA": [
+                "CUMBA",
+                "GITARAMUKA",
+                "MWIKA",
+                "NKANDA",
+                "NYANKURAZO",
+                "NYARUGATI"
+            ],
+            "GASHIKANWA": [
+                "CIHONDA",
+                "GASHIKANWA",
+                "KIVUMU",
+                "MARURI",
+                "NINI",
+                "RWIZINGWE"
+            ],
+            "GATOBO": [
+                "BUHORO",
+                "BUTAGANDA",
+                "GITANGA",
+                "MUSUMBA",
+                "RUHENGERI",
+                "SIGI"
+            ],
+            "KABUYE": [
+                "BUGANUKA",
+                "KABUYE",
+                "MUBIRA",
+                "MUKONI",
+                "MUTOBO",
+                "NYAKIBINGO",
+                "NYAMUGARI",
+                "RIMIRO",
+                "RUYAGA"
+            ],
+            "KANANIRA": [
+                "KAMIRA",
+                "KANANIRA",
+                "MURAMBA",
+                "RUGABO",
+                "RUNINI",
+                "RUYOGORO"
+            ],
+            "MUBANGA": [
+                "GITWENZI",
+                "KIMEREJANA",
+                "MIHIGO",
+                "MUBANGA",
+                "MUHAMA",
+                "NTIBA"
+            ],
+            "MUSENYI": [
+                "BOMBA",
+                "GITWA",
+                "MAFU",
+                "MIRANGO",
+                "MUGIRAMPEKE",
+                "MUSAKAZI",
+                "MUSENYI",
+                "NYAGASEBEYI",
+                "RUSHOKA",
+                "RUYAGA"
+            ],
+            "NGOMA": [
+                "BUTAHA",
+                "GATUKUZA",
+                "KABAMBA",
+                "NGOMA",
+                "RUTANGA"
+            ],
+            "NYAGATOVU": [],
+            "REMERA": [
+                "GATARE",
+                "MAFURO",
+                "REMERA",
+                "RUSENGO",
+                "RUTAMBWE",
+                "SABUNDA"
+            ],
+            "RUHORORO": [
+                "BUCAMIHIGO",
+                "BUNIHA",
+                "CAGURA",
+                "GITAMO",
+                "GITANGA",
+                "GITARAMUKA",
+                "KAGOMA",
+                "KINYAMI",
+                "RWAMIKO"
+            ],
+            "TABA": [
+                "BANDA",
+                "GITURWE",
+                "KOBERO",
+                "NKOTO",
+                "NYARUNAZI",
+                "NYINYA",
+                "RYARUNYINYA"
+            ],
+            "TANGARA": [
+                "BWITOYI",
+                "GASEKANYA",
+                "GISURA",
+                "KIGOMERO",
+                "KIRUHURA",
+                "MBASI",
+                "MYANDO",
+                "NGENDO",
+                "NYAKABANDA"
+            ]
+        }
+    },
+    "PROVINCE DE GITEGA": {
+        "BUGENDANA": {
+            "BITARE": [
+                "BITARE",
+                "CARIRE",
+                "GATERAMA",
+                "GITONGO",
+                "KIBASI",
+                "KIBUNGO",
+                "RUNVERI"
+            ],
+            "BUGENDANA": [
+                "CISHWA",
+                "JENDA",
+                "MUGITEGA",
+                "MUKORO",
+                "MWURIRE",
+                "NKANDA",
+                "RWINGIRI"
+            ],
+            "GITONGO": [
+                "GITONGO",
+                "MASANGO",
+                "MURIRIMBO",
+                "MUYANGE",
+                "MUZENGA",
+                "MWUMBA",
+                "NKONGWE"
+            ],
+            "MUGERA": [
+                "GITORA",
+                "MIRAMA",
+                "NYAMAGANA",
+                "RUSHANGA"
+            ],
+            "MUTAHO": [
+                "BIGERA",
+                "BIGERA",
+                "KIGWATI",
+                "MUSHIKANWA",
+                "MUTAHO",
+                "NYABISAKA",
+                "NYANGUNGU"
+            ],
+            "MUTOYI": [
+                "KIVUVU",
+                "MUTOYI",
+                "NVAKERU",
+                "NYAGISENYI"
+            ],
+            "RWISABI": [
+                "GERANGABO",
+                "KIDASHA",
+                "KINYINYA",
+                "KIVOGA",
+                "NGOMA",
+                "NZOVE",
+                "RURENGERA"
+            ]
+        },
+        "GISHUBI": {
+            "BUKIRASAZI": [
+                "BUKIRASAZI",
+                "MIGANO",
+                "MPINGWE",
+                "NYAMBUYE",
+                "RUGOMA",
+                "RWINYANA",
+                "SHAVA"
+            ],
+            "BUKORO": [
+                "BIHOMVORA",
+                "BIKINGI",
+                "BUKORO",
+                "JURWE",
+                "MASARE",
+                "MUHORORO"
+            ],
+            "BURAZA": [
+                "BUBAJI",
+                "BURAZA",
+                "BURIZA",
+                "GICUMBI",
+                "KABUMBE",
+                "MUSEBEYI",
+                "NDAVA"
+            ],
+            "BUTEZI": [
+                "BUTEMBA",
+                "BUTEZI",
+                "MUYANGE",
+                "NDAGO"
+            ],
+            "GISHUBI": [
+                "BUKWAVU",
+                "GISHUBI",
+                "MUGOZI",
+                "MUHUZU",
+                "MUNYINYA",
+                "NYAKIGINA",
+                "REMERA",
+                "RUHANDE"
+            ],
+            "KAVUMU": [
+                "KIBAGARA",
+                "KIBAYA",
+                "KINYONZO",
+                "MAHONDA",
+                "MURAMA",
+                "NVAMUGARI",
+                "NYAKARAMBO"
+            ],
+            "KIBERE": [
+                "BUNYUKA",
+                "KIBERE",
+                "NYAMISURE",
+                "RUGABANO",
+                "RUKOKI"
+            ],
+            "KIBUYE": [
+                "BUHANDA",
+                "GASONGATI",
+                "KIBUYE",
+                "RUHINDA",
+                "RUVUMU",
+                "TEMA"
+            ],
+            "MAHONDA": [
+                "BIBATE",
+                "BUGEGA",
+                "GISURA",
+                "GITARAMUKA",
+                "MAHONDA",
+                "MAZA",
+                "MUGANO",
+                "RWEZA"
+            ],
+            "MUGARURO": [
+                "BUCANA",
+                "GATARE",
+                "GATOZE",
+                "KEJARI",
+                "MIKORE",
+                "MUGARURO",
+                "MUHAGAZE",
+                "MUJEJURU",
+                "RUKIGA",
+                "RWITAMBA"
+            ],
+            "MURAMBI": [
+                "GAHEMBE",
+                "GATWARO",
+                "GITARAMUKA",
+                "MURAMBI"
+            ],
+            "NYABIRABA": [
+                "CIMBA",
+                "KAYOGORO",
+                "MURANGARA",
+                "MUREHE",
+                "NTUNDA",
+                "NYAMUTOBO",
+                "YANZA"
+            ],
+            "NYABITANGA": [
+                "GIKUKA",
+                "KIGOMERA",
+                "KIGUFI",
+                "MUSENGA",
+                "NDAGO",
+                "NYAKINAZI",
+                "NYAMIRAMA",
+                "NYAMUGARI",
+                "RURIMBI"
+            ],
+            "NYARUSANGE": [
+                "BIZIYA",
+                "GASENYI",
+                "KABIMBA",
+                "KIGARA",
+                "MUZIMA",
+                "NYARUBENGA",
+                "TYE"
+            ],
+            "RYANSORO": [
+                "MIRANGO",
+                "MURENGE",
+                "NGARUZWA",
+                "NTUNDA",
+                "NYENTAMBWE",
+                "RUSAGA"
+            ]
+        },
+        "GITEGA": {
+            "BUHEVYI": [
+                "BUHORO",
+                "KAGOMA",
+                "KANYONGA",
+                "RUKOBE",
+                "RUTEGAMA"
+            ],
+            "BUHINDA": [
+                "GIHAMAGARA",
+                "BUHINDA",
+                "KIBOGOYE",
+                "KIRAMBI",
+                "KIREMBA",
+                "KUGITEGA",
+                "MUGOMERA",
+                "PENIYERE",
+                "RUHANZA"
+            ],
+            "GIHETA": [
+                "BIHORORO",
+                "GISURU",
+                "KIBOGOYE",
+                "KIREMERA",
+                "KORANE",
+                "MUREMERA",
+                "RUHANZA",
+                "RUTEGAMA"
+            ],
+            "ITABA": [
+                "BUTARE",
+                "GISIKARA",
+                "KANYINYA",
+                "KAREMBA",
+                "KINYARUKO",
+                "LTABA",
+                "MACU",
+                "MUTANGA",
+                "NKIMA"
+            ],
+            "KABANGA": [
+                "GIHEHE",
+                "GIHUGA",
+                "KAGUHU",
+                "KIBIMBA",
+                "MURAYI",
+                "MUSAMA",
+                "MUYANGE",
+                "NYAMUGARI",
+                "RWERU"
+            ],
+            "KIRIBA": [
+                "GASUNU",
+                "GISARARA",
+                "GISHUHA",
+                "KAMONYI",
+                "KIBANDE",
+                "KIRIBA",
+                "MASASU",
+                "RUBARASI",
+                "RWINGIRI"
+            ],
+            "MAKEBUKO": [
+                "BUGUMBASHA",
+                "GASASA",
+                "KAGEGE",
+                "MAKEBUKO",
+                "MAVUVU",
+                "NGUNDU",
+                "NTITA",
+                "RWANDA",
+                "RWESERO"
+            ],
+            "MARAMVYA": [
+                "BUGA",
+                "JANJA",
+                "KAROBA",
+                "KIYANGE",
+                "MURAGO",
+                "MUSAVE",
+                "MUYANGE",
+                "RUSAGARA",
+                "RWEZAMENYO",
+                "SIMBA"
+            ],
+            "MARIZA": [
+                "BUKINGA",
+                "KANYINYA",
+                "MITIMIRE",
+                "MUBUGA",
+                "NYARUNAZI"
+            ],
+            "MUBUGA": [
+                "BUKWAZO",
+                "KARENDA",
+                "KIMANAMA",
+                "MIRAMA",
+                "MUBUGA",
+                "MUKANDA",
+                "MURIRWE",
+                "NGOBEKE"
+            ],
+            "MUNGWA": [
+                "BIHANGA",
+                "BUTAMUHEBA",
+                "JIMBI",
+                "KARERA",
+                "KIBIRI",
+                "MUGOBOKA",
+                "MUNGWA",
+                "RUTOKE",
+                "RWEZA"
+            ],
+            "MURENDA": [
+                "BUTOBWE",
+                "GASAGARA",
+                "GASENYI",
+                "MUHORORO",
+                "MURENDA",
+                "MWANZARI",
+                "MWUMBA",
+                "NTOBWE",
+                "NYAMAGANDIKA",
+                "RUTANGANIKA"
+            ],
+            "NYAMUGARI": [
+                "BWOGA",
+                "MAGARAMA",
+                "MUSAVE",
+                "MUSHASHA",
+                "MUSINZIRA",
+                "NYABISINDU",
+                "NYABUTUTSI",
+                "NYAMUGARI",
+                "RANGO",
+                "SHATANYA",
+                "YOBA"
+            ],
+            "RUTEGAMA": [
+                "BIROHE",
+                "CERU",
+                "GITAMO",
+                "HIGIRO",
+                "MAHONDA",
+                "MUGUTU",
+                "NYAKIBINGO",
+                "RUBAMVYI",
+                "RUBARASI",
+                "RUKOBA",
+                "RUTEGAMA",
+                "SONGA",
+                "ZEGE"
+            ]
+        },
+        "KARUSI": {
+            "BUGENYUZI": [
+                "BUGENYUZI",
+                "CANZIKIRO",
+                "CUBA",
+                "GASHANGA",
+                "KANAZI",
+                "KIGUFI",
+                "KIRANDA",
+                "MURAMBA",
+                "MUYANGE",
+                "NYAGOBA"
+            ],
+            "BUHIGA": [
+                "KARUNYINYA",
+                "BUHIGA",
+                "GITANGA",
+                "MAGAMBA",
+                "MWOYA",
+                "NZIBARIBA",
+                "RAMVYA",
+                "RUVUMU",
+                "RWINGOMA"
+            ],
+            "BUHINDYE": [
+                "BUHINDYE",
+                "GISHIKANWA",
+                "KIDAHWE",
+                "NYAMIRAMBO",
+                "RWANDAGARO",
+                "TEME"
+            ],
+            "BUHINYUZA": [
+                "BUHINYUZA",
+                "BUSHIRAMBEHO",
+                "GISENYI",
+                "KANYANGE",
+                "NKORONKO",
+                "RUTEGAMA"
+            ],
+            "CIRAMBO": [
+                "CIRAMBO",
+                "KINYOTA",
+                "KIYANGE",
+                "MARAMVYA",
+                "RUSAGARA",
+                "RWIZINOWE"
+            ],
+            "GISIMBAWAGA": [
+                "BUTAHA",
+                "GASERA",
+                "GISIMBAWAGA",
+                "KIBUYE",
+                "MUTARA"
+            ],
+            "GITARAMUKA": [
+                "GASASA",
+                "GITARAMUKA",
+                "KAGWA",
+                "KIBENGA",
+                "NYARUTOVU",
+                "RUBUGA"
+            ],
+            "KIBUMBWE": [
+                "GASEKANYA",
+                "KIBUMBWE",
+                "MUGENDE",
+                "MUVUMU",
+                "NYAKABUVU"
+            ],
+            "MAYENZI": [
+                "BURENZA",
+                "CIGATI",
+                "GASENYI",
+                "KARAMBA",
+                "MAYENZI",
+                "RUDARAZA",
+                "RUTONGANIKWA",
+                "RUYAGA",
+                "SHANGA"
+            ],
+            "MUBARAGAZA": [
+                "KIGOMA",
+                "MUBARAGAZA",
+                "MUSENGA",
+                "SAGARA",
+                "YAGIZO"
+            ],
+            "MUHWEZA": [
+                "BANDA",
+                "KAJERI",
+                "KARURI",
+                "MUHWEZA",
+                "NYAMABEGA",
+                "RUKAMBA"
+            ],
+            "MUTUMBA": [
+                "BIBARA",
+                "KANYINYA",
+                "RABIRO",
+                "RWANGARA"
+            ],
+            "NTUNDA": [
+                "BIKINGA",
+                "BUGWANA",
+                "KIGOZI",
+                "NGAYANE",
+                "NTUNDA"
+            ],
+            "NYAMUGARI": [
+                "KIGOMA",
+                "KIGWATI",
+                "NYAMUGARI",
+                "RUBIMBA"
+            ],
+            "NYARUHINDA": [
+                "GAHAHE",
+                "GAHASHI",
+                "GITANDU",
+                "NYARUHINDA",
+                "RUHATA"
+            ],
+            "RUGAZI": [
+                "BONERO",
+                "BURENZA",
+                "MUBAYA",
+                "MUNYINYA",
+                "RUGAZI",
+                "RUSENGO",
+                "TAMBI"
+            ]
+        },
+        "KIGANDA": {
+            "BUHANGURA": [
+                "BUHANGURA",
+                "BURENZA",
+                "JANGA",
+                "MASAMA",
+                "MUBUGA",
+                "RUGARI"
+            ],
+            "GASURA": [
+                "GASENYI",
+                "KABUYE",
+                "KIGABIRO",
+                "MUREHE",
+                "NETE",
+                "TABA"
+            ],
+            "GATABO": [
+                "GATABO",
+                "KIVYEYI",
+                "MARTYAZO",
+                "MURAMBI",
+                "NYAGISOZI"
+            ],
+            "KANYAMI": [
+                "GAHWEZA",
+                "KANYAMI",
+                "MUSONGATI",
+                "NGARA"
+            ],
+            "KIGANDA": [
+                "BURENZA",
+                "KANERWA",
+                "KIGANDA",
+                "NKOMWE"
+            ],
+            "MUSHIKAMO": [
+                "BUPFUNDA",
+                "MUNYINYA",
+                "MURINZI",
+                "MUSAVE",
+                "MUSHIKAMO",
+                "NKONYOVU",
+                "NYAKARARO",
+                "NYAMITWENZI"
+            ],
+            "RENGA": [
+                "KAYANGE",
+                "RENGA",
+                "RUBUMBA",
+                "RUVUMU"
+            ],
+            "RUTEGAMA": [
+                "BUBANDA",
+                "BURYOHE",
+                "CAMUMANDU",
+                "CUMBA",
+                "GASANGE",
+                "GASHINGWA",
+                "KINYONI",
+                "MARUMANE",
+                "MUNANIRA",
+                "NYARUKERE",
+                "NYARUNAZI",
+                "RUTEGAMA"
+            ]
+        },
+        "MURAMVYA": {
+            "BUGARAMA": [
+                "BUGARAMA",
+                "BUSIMBA",
+                "KIBOGOYE",
+                "MPEHE"
+            ],
+            "BUKEYE": [
+                "GAHAGA",
+                "GIKONGE",
+                "KIVOGERO",
+                "RWETETO",
+                "SHUMBA"
+            ],
+            "KIBUMBU": [
+                "BIRWANA",
+                "BUYAGA",
+                "KIBUMBU",
+                "KIRIKA",
+                "RABIRO"
+            ],
+            "MBUYE": [
+                "KIGINA",
+                "KIREMBERA",
+                "KIZIBA",
+                "MBUYE",
+                "MIGEZI",
+                "MUGERERA",
+                "MURAMA",
+                "MWEGERA",
+                "NYAKIJWIRA",
+                "RWUYA",
+                "TEKA",
+                "TEMERE"
+            ],
+            "MURAMVYA": [
+                "BIGANDA",
+                "BURAMBANA",
+                "MASANGO",
+                "MUBARAZI",
+                "MURAMBI",
+                "MURAMVYA",
+                "MURAMVYA",
+                "MUSAGARA"
+            ],
+            "NYARUCAMO": [
+                "BUHORWA",
+                "GAHARO",
+                "KIZIGURO",
+                "MUSUMBA",
+                "NYARUCAMO"
+            ],
+            "SHOMBO": [
+                "GATWARO",
+                "MIRINZI",
+                "MUBIRA",
+                "REMERA",
+                "RUHINGA",
+                "SHOMBO"
+            ]
+        },
+        "MWARO": {
+            "BISORO": [
+                "BUBURU",
+                "GITARAMUKA",
+                "KIGANDA",
+                "MABAYA",
+                "MUSUMBA"
+            ],
+            "GATWE": [
+                "BWAKIRA",
+                "KANYAMI",
+                "MAGO",
+                "MARAMVYA",
+                "NYAGITONGATI",
+                "NYAMUGARI",
+                "RWUVA"
+            ],
+            "GISOZI": [
+                "BUBURU",
+                "GISOZI",
+                "KIBIMBA",
+                "MUSIVYA",
+                "NDAVA",
+                "NYAMIYAGA",
+                "NYARUKINYA",
+                "RUYANGNE",
+                "RWEZA"
+            ],
+            "KANKA": [
+                "BUHABWA",
+                "KANKA",
+                "KARIBA",
+                "MASANGO",
+                "NYABISIGA",
+                "RUBAMVYE"
+            ],
+            "KAYOKWE": [
+                "BENJA",
+                "KIBOGOYE",
+                "MUSAMA",
+                "RURAMBA",
+                "RUSIVYA",
+                "RUVUMU",
+                "SASWE"
+            ],
+            "MAKAMBA": [
+                "GASENYI",
+                "KIRAMBI",
+                "MAKAMBA",
+                "NYAMIYAGA",
+                "NYAMURENGE",
+                "RWINTARE"
+            ],
+            "MUYEBE": [
+                "BISORO",
+                "GITUNGA",
+                "MIGENDE",
+                "MUREHE",
+                "MUYEBE",
+                "NYAKIBARI",
+                "RWANKANGOMA"
+            ],
+            "MWARO": [
+                "BISHA",
+                "GASUMO",
+                "GATARE",
+                "GIHINGA",
+                "KAGOMA",
+                "KIZI",
+                "NGARA",
+                "NKUNDUSI",
+                "RURTYAZO",
+                "RUVUMERA"
+            ],
+            "NYAKARARO": [
+                "BUTEGANA",
+                "KIYANGE",
+                "MUGERO",
+                "MUSIMBWE",
+                "NYAGAHWABARE",
+                "NYAKIRWA"
+            ],
+            "RORERO": [
+                "KIRIKA",
+                "KIVOGA",
+                "MASHUNZI",
+                "MUNANIRA"
+            ]
+        },
+        "NYABIHANGA": {
+            "FOTA": [
+                "FOTA",
+                "GAHONDO",
+                "GATSINGA",
+                "KIGARAMA",
+                "NGORORE"
+            ],
+            "KIBUGERE": [
+                "BUHOGO",
+                "KAVUMU",
+                "KIBUNGERE",
+                "MARTYAZO",
+                "MUSONGATI",
+                "MUYEBE"
+            ],
+            "MATONGO": [
+                "KAMUSHIHA",
+                "MATONGO",
+                "NGORO",
+                "NYABISAKA",
+                "NYAMURENGE"
+            ],
+            "MBOGORA": [
+                "BUTEGEYE",
+                "GIHOMA",
+                "KIVOMWA",
+                "MBOGORA",
+                "MIGERA",
+                "MUHAGANYA",
+                "MUYANGE",
+                "NYARUBAVI"
+            ],
+            "MUNAGO": [
+                "GITARAMUKA",
+                "KIBOGOYE",
+                "KIBUNGO",
+                "MAGAMBA",
+                "MUNAGO",
+                "NYAMITORE"
+            ],
+            "MURAGO": [
+                "BUGERA",
+                "HIGIRO",
+                "KABOGI",
+                "MURAGO",
+                "RANGO"
+            ],
+            "MUSAMA": [
+                "GISIRTYE",
+                "ITEKA",
+                "KIRARNBI",
+                "MUSAMA",
+                "NYAMIBANGA"
+            ],
+            "NDAVA": [
+                "BUTAZI",
+                "GITABA",
+                "MPANUKA",
+                "MUYOGORO",
+                "NDAVA"
+            ],
+            "NYABIHANGA": [
+                "GATWE",
+                "KIVUZO",
+                "MITERAMA",
+                "MUBUGA",
+                "MURAMA",
+                "TABA"
+            ],
+            "NYARUCAMO": [
+                "BUGORORA",
+                "BUNYANGE",
+                "KIGA",
+                "NKURUNZI",
+                "NYAMIGOGO"
+            ],
+            "RUSAKA": [
+                "GASEKEBUYE",
+                "GIHINI",
+                "GIKEBUKA",
+                "KIBIMBA",
+                "KIYEGE",
+                "MARTYAZO",
+                "MPUMBU",
+                "MUREBA",
+                "NYAGASHANGA",
+                "NYAMUGARI",
+                "RUSAKA",
+                "SHANA"
+            ],
+            "YANZA": [
+                "KINYOVU",
+                "MAHONDA",
+                "MURAMBI",
+                "NAMANDE",
+                "RUCUNDA"
+            ]
+        },
+        "SHOMBO": {
+            "GATONDE": [
+                "GATONDE",
+                "GITIBU",
+                "MAZITA",
+                "NYENZI",
+                "RUVUMU",
+                "TAHA"
+            ],
+            "GIHOGAZI": [
+                "BIKINGA",
+                "GIHOGAZI",
+                "KIBEZI",
+                "MUGERO",
+                "MURAGO",
+                "RAMBA"
+            ],
+            "GIKOMBE": [
+                "BUTWE",
+                "GAHARO",
+                "GIKOMBE"
+            ],
+            "MASABO": [
+                "KABWIRA",
+                "MUGOBOKA",
+                "RUHARO",
+                "RUSASA",
+                "RUYOGORO",
+                "RWIMBOGO"
+            ],
+            "MASAMA": [
+                "BUTAMENWA",
+                "MASAMA",
+                "RUGWIZA",
+                "RUHUMA",
+                "RWINKA"
+            ],
+            "MUGOGO": [
+                "KIZINGOMA",
+                "MUGOGO",
+                "RUVUMU",
+                "RUYAGA",
+                "TABA"
+            ],
+            "MUNANIRA": [
+                "GAHORORO",
+                "KIVOGA",
+                "MUNANIRA",
+                "MUSHIKANWA",
+                "RUGANIRA",
+                "RUTEGAMA"
+            ],
+            "NYABIBUYE": [
+                "BUKIRASAZI",
+                "GATABO",
+                "GITARAMUKA",
+                "KIRYAMA",
+                "NYABIBUYE"
+            ],
+            "NYABIKERE": [
+                "GATAMBA",
+                "MARAMVYA",
+                "MBABAZI",
+                "MUBANGA",
+                "NGUGO",
+                "NYARUNAZI",
+                "RUYOGORO",
+                "RWANDAGARO"
+            ],
+            "NYARURAMBI": [
+                "KIGORA",
+                "KIYANGE",
+                "MUHIGO",
+                "MUHORORO"
+            ],
+            "RUSAMAZA": [
+                "BIHEMBE",
+                "GASENYI",
+                "GASIVYA",
+                "MUZENGA",
+                "NYARNIYAGA",
+                "RUSARNAZA"
+            ],
+            "RUSI": [
+                "KIVOGA",
+                "MUJENJWA",
+                "RUSI",
+                "SHOMBO"
+            ]
+        }
+    }
+}
